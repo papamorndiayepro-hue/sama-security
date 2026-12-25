@@ -1,0 +1,10 @@
+{
+  "name": "librairie-touba-darou-rahim",
+  "version": "1.0.0",
+  "description": "Site vitrine trilingue (FR/EN/AR) de la Librairie Touba Darou Rahim à Petersen, Dakar.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 8000",
+    "dev": "python3 -m http.server 8000"
+  }
+}

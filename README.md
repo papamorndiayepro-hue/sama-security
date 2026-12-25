@@ -1,39 +1,22 @@
-# Sama Sécurité : site vitrine
+# Librairie Touba Darou Rahim (LTDR) — Site Vitrine
 
-Site d'une seule page pour Sama Sécurité, agence de sécurité privée au Sénégal.
-HTML, CSS et JavaScript sans framework ni étape de compilation.
+Site web vitrine trilingue (**Français**, **Anglais**, **Arabe** avec support complet RTL) de la **Librairie Touba Darou Rahim**, librairie et papeterie située à **Petersen, Dakar (Sénégal)**.
 
-## Contenu
+## Fonctionnalités
 
-- `index.html` : la page complète (styles et scripts inclus)
-- `images/` : le logo et les photos
+- **Multilingue (FR / EN / AR)** : bascule instantanée entre le français, l'anglais et l'arabe (direction `rtl` automatique) avec mémorisation du choix dans `localStorage`.
+- **Mode clair & mode sombre** : détection automatique de la préférence système + bouton de bascule manuel persistant.
+- **Catalogue enrichi avec recherche et filtres** : ouvrages religieux (Coran, La Voie du Musulman, Al-Muqaddima Al-'Izziyya, La Risâla, Riyad as-Salihin, Ibn Kathir, Tabary, As-Sa'dî...), littérature africaine et sénégalaise, classiques mondiaux, jeunesse, développement personnel, ainsi que **manuels d'éducation** (*Ami et Rémi* CI/CP/CE1, calcul et maths, encyclopédies, atlas, dictionnaires, annales BFEM/Bac).
+- **Vraies couvertures automatiques** : chargement prioritaire depuis **Open Library** (par ISBN), puis bascule automatique sur **Google Books API**, et enfin illustration SVG de secours stylisée.
+- **Contact direct** : formulaire interactif permettant d'envoyer une demande pré-remplie directement sur **WhatsApp** (`+221 77 103 24 76`) ou par **e-mail** (`Diopccheikh89@gmail.com`).
 
-## Voir le site en local
+## Comment lancer le site en local
 
-Ouvrez `index.html` dans un navigateur, ou lancez dans ce dossier :
-
-    python3 -m http.server 8000
-
-puis allez sur http://localhost:8000
-
-## Mise en ligne
-
-Envoyez `index.html` et le dossier `images/` à la racine de votre hébergeur.
-
-## Modifications courantes
-
-- **Numéro de téléphone et WhatsApp** : remplacez dans tout `index.html` les formes `221765889698`, `76 588 96 98` et `+221 76 588 96 98`.
-- **Photo** : remplacez le fichier dans `images/` en gardant le même nom. La grande photo d'accueil existe en deux tailles : `img02.webp` et `img02-800.webp`.
-- **Couleurs** : variables au début du bloc `<style>` (`--navy`, `--red`, etc.).
-- **Textes et services** : directement dans `index.html`. Un nouveau service doit aussi être ajouté à la liste du formulaire (`id="fService"`).
-
-## Formulaire de devis
-
-Il n'y a pas de serveur : le formulaire prépare un message et ouvre WhatsApp.
-
-## Avant publication
-
-- [ ] Mettre l'adresse complète (avec le nom de domaine) dans la balise `og:image`, de préférence vers un JPG
-- [ ] Tester les boutons d'appel, WhatsApp et « Copier » sur téléphone
-- [ ] Vérifier l'affichage sur ordinateur et sur mobile
-- [ ] Vérifier que les photos et leurs légendes ne présentent pas d'images fictives comme des missions réelles
+1. **Ouverture directe** : double-cliquez sur `index.html`.
+2. **Avec Python 3** :
+   ```bash
+   python3 -m http.server 8000
+   ```
+   Puis ouvrez `http://localhost:8000`.
+3. **Avec Node.js** : `npm start`.
+4. **Déploiement** : fichiers `netlify.toml`, `render.yaml` et `vercel.json` prêts à l'emploi.

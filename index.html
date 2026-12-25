@@ -1,3053 +1,481 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Sama Sécurité — Sécurité privée au Sénégal</title>
-  <meta name="claude:search" content="Site vitrine de Sama Sécurité, agence de sécurité privée au Sénégal. On y découvre les services, des photos et un formulaire de devis envoyé par WhatsApp. Design bleu marine et rouge sur fond blanc.">
-  <meta name="theme-color" content="#141c3f">
-  <link rel="icon" href="images/img01.jpg">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="fr_SN">
-  <meta property="og:title" content="Sama Sécurité — Sécurité privée au Sénégal">
-  <meta property="og:description" content="Gardiennage, rondes 24h/7j, intervention et protection. 76 588 96 98.">
-  <meta property="og:image" content="images/img02.webp">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Sama Sécurité", "description": "Agence de sécurité privée au Sénégal", "telephone": "+221765889698", "areaServed": "SN", "address": {"@type": "PostalAddress", "addressCountry": "SN"}}</script>
-  <meta name="description" content="Sama Sécurité, agence de sécurité privée au Sénégal : gardiennage, accueil et contrôle d’accès, rondes 24h/7j, agents cynophiles, intervention, protection rapprochée, sécurité événementielle, vidéosurveillance et audit. Contact direct et WhatsApp : 76 588 96 98.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --navy: #141c3f;
-      --navy-deep: #0c1127;
-      --navy-mid: #1e2854;
-      --red: #c4211d;
-      --red-dark: #a21916;
-      --red-soft: rgba(196, 33, 29, 0.08);
-      --bg: #ffffff;
-      --soft: #eef0f6;
-      --soft-alt: #f6f7fb;
-      --border: #d8deec;
-      --fg: #141c3f;
-      --muted: #4b5578;
-      --whatsapp: #18864b;
-      --whatsapp-dark: #136e3d;
-      --radius: 8px;
-      --radius-lg: 14px;
-      --shadow-sm: 0 2px 10px rgba(20, 28, 63, 0.06);
-      --shadow-md: 0 12px 32px rgba(20, 28, 63, 0.10);
-      --shadow-lg: 0 20px 48px rgba(12, 17, 39, 0.18);
-      --container: 1200px;
-      box-sizing: border-box;
-      color-scheme: light;
-    }
-
-    *, *::before, *::after {
-      box-sizing: inherit;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 96px;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: 'Barlow', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      padding-bottom: env(safe-area-inset-bottom, 0px);
-    }
-
-    h1, h2, h3, h4 {
-      font-family: 'Barlow Condensed', Impact, system-ui, sans-serif;
-      line-height: 1.08;
-      letter-spacing: 0.01em;
-      color: inherit;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button, input, select, textarea {
-      font: inherit;
-      color: inherit;
-    }
-
-    .container {
-      width: min(100% - 2.5rem, var(--container));
-      margin-inline: auto;
-    }
-
-    /* Refined icons base */
-    .icon {
-      width: 1.15em;
-      height: 1.15em;
-      flex-shrink: 0;
-      display: inline-block;
-      vertical-align: middle;
-    }
-
-    .icon-lg {
-      width: 24px;
-      height: 24px;
-    }
-
-    /* Top utility bar */
-    .topbar {
-      background: var(--navy-deep);
-      color: rgba(255, 255, 255, 0.92);
-      font-size: 0.875rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 8px 0;
-      flex-wrap: wrap;
-    }
-
-    .topbar-meta {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      color: rgba(255, 255, 255, 0.82);
-    }
-
-    .topbar-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-weight: 500;
-    }
-
-    .topbar-item svg {
-      color: #e85854;
-    }
-
-    .topbar-actions {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .topbar-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-weight: 600;
-      color: #ffffff;
-      transition: opacity 0.2s ease;
-    }
-
-    .topbar-link:hover {
-      opacity: 0.82;
-    }
-
-    .topbar-link--wa {
-      color: #6ee7a8;
-    }
-
-    /* Main sticky header — crisp white to respect the logo */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: #ffffff;
-      border-bottom: 3px solid var(--red);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      min-height: 76px;
-      padding: 8px 0;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      flex-shrink: 0;
-    }
-
-    .brand img {
-      height: 58px;
-      width: auto;
-      max-width: 210px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 4px;
-    }
-
-    .brand-fallback {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 4px 0;
-    }
-
-    .brand-fallback-badge {
-      width: 44px;
-      height: 44px;
-      border-radius: 8px;
-      background: var(--navy);
-      color: #ffffff;
-      display: grid;
-      place-items: center;
-      border-bottom: 3px solid var(--red);
-    }
-
-    .brand-fallback-text strong {
-      display: block;
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 1.35rem;
-      letter-spacing: 0.03em;
-      color: var(--navy);
-      line-height: 1;
-    }
-
-    .brand-fallback-text span {
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--red);
-    }
-
-    .main-nav {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .main-nav a {
-      font-weight: 600;
-      font-size: 0.98rem;
-      color: var(--navy);
-      position: relative;
-      padding: 6px 0;
-      white-space: nowrap;
-      transition: color 0.2s ease;
-    }
-
-    .main-nav a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 2px;
-      background: var(--red);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.22s ease;
-    }
-
-    .main-nav a:hover {
-      color: var(--red);
-    }
-
-    .main-nav a:hover::after {
-      transform: scaleX(1);
-    }
-
-    .header-cta {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0;
-    }
-
-    .phone-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 9px 14px;
-      border-radius: var(--radius);
-      border: 1.5px solid var(--border);
-      background: var(--soft-alt);
-      color: var(--navy);
-      font-weight: 700;
-      font-size: 0.95rem;
-      white-space: nowrap;
-      transition: border-color 0.2s ease, background 0.2s ease;
-    }
-
-    .phone-pill:hover {
-      border-color: var(--navy);
-      background: var(--soft);
-    }
-
-    .phone-pill svg {
-      color: var(--red);
-    }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 12px 22px;
-      border-radius: var(--radius);
-      border: 1.5px solid transparent;
-      font-weight: 600;
-      font-size: 0.98rem;
-      cursor: pointer;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .btn:active {
-      transform: translateY(1px);
-    }
-
-    .btn-primary {
-      background: var(--red);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: var(--red-dark);
-      box-shadow: 0 8px 20px rgba(196, 33, 29, 0.28);
-    }
-
-    .btn-whatsapp {
-      background: var(--whatsapp);
-      color: #ffffff;
-    }
-
-    .btn-whatsapp:hover {
-      background: var(--whatsapp-dark);
-      box-shadow: 0 8px 20px rgba(24, 134, 75, 0.28);
-    }
-
-    .btn-outline-light {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.34);
-      color: #ffffff;
-    }
-
-    .btn-outline-light:hover {
-      background: rgba(255, 255, 255, 0.16);
-      border-color: #ffffff;
-    }
-
-    .btn-outline-navy {
-      background: transparent;
-      border-color: var(--navy);
-      color: var(--navy);
-    }
-
-    .btn-outline-navy:hover {
-      background: var(--navy);
-      color: #ffffff;
-    }
-
-    .btn-sm {
-      padding: 9px 14px;
-      font-size: 0.9rem;
-    }
-
-    /* Mobile navigation */
-    .nav-toggle {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      border-radius: var(--radius);
-      border: 1.5px solid var(--border);
-      background: #ffffff;
-      color: var(--navy);
-      cursor: pointer;
-    }
-
-    .mobile-drawer {
-      display: none;
-      background: #ffffff;
-      border-top: 1px solid var(--border);
-      padding: 16px 0 22px;
-    }
-
-    .mobile-drawer.is-open {
-      display: block;
-    }
-
-    .mobile-drawer nav {
-      display: grid;
-      gap: 4px;
-      margin-bottom: 16px;
-    }
-
-    .mobile-drawer nav a {
-      padding: 10px 12px;
-      font-weight: 600;
-      border-radius: var(--radius);
-      color: var(--navy);
-    }
-
-    .mobile-drawer nav a:hover {
-      background: var(--soft);
-    }
-
-    .mobile-drawer-actions {
-      display: grid;
-      gap: 10px;
-    }
-
-    /* Hero section */
-    .hero {
-      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 58%, #1a2552 100%);
-      color: #ffffff;
-      position: relative;
-      overflow: hidden;
-      padding: 58px 0 68px;
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 48px 48px;
-      pointer-events: none;
-    }
-
-    .hero-grid {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: #ffffff;
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 18px;
-    }
-
-    .eyebrow-bar {
-      width: 18px;
-      height: 3px;
-      background: var(--red);
-      border-radius: 2px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.7rem, 5.2vw, 4.35rem);
-      font-weight: 700;
-      margin-bottom: 18px;
-    }
-
-    .hero-lead {
-      font-size: 1.15rem;
-      line-height: 1.65;
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 58ch;
-      margin-bottom: 24px;
-    }
-
-    .hero-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 24px;
-      margin-bottom: 30px;
-      list-style: none;
-    }
-
-    .hero-points li {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.94);
-    }
-
-    .hero-points svg {
-      color: #ef5a56;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .hero-media {
-      position: relative;
-    }
-
-    .hero-frame {
-      position: relative;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: var(--shadow-lg);
-      background: var(--navy-mid);
-      aspect-ratio: 4 / 3;
-    }
-
-    .hero-frame::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, transparent 55%, rgba(12, 17, 39, 0.55) 100%);
-      pointer-events: none;
-    }
-
-    .hero-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .hero-badge {
-      position: absolute;
-      left: 18px;
-      right: 18px;
-      bottom: 18px;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 14px 18px;
-      border-radius: 10px;
-      background: rgba(12, 17, 39, 0.92);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-left: 4px solid var(--red);
-      backdrop-filter: blur(8px);
-    }
-
-    .hero-badge-title {
-      font-weight: 700;
-      font-size: 0.98rem;
-      color: #ffffff;
-    }
-
-    .hero-badge-sub {
-      font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.78);
-    }
-
-    .hero-badge-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: #ffffff;
-      padding: 7px 12px;
-      border-radius: 6px;
-      background: var(--red);
-      flex-shrink: 0;
-    }
-
-    /* Clarity / Who we protect strip */
-    .pillars-bar {
-      background: var(--soft);
-      border-bottom: 1px solid var(--border);
-      padding: 28px 0;
-    }
-
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
-    .pillar-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      background: #ffffff;
-      padding: 18px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-    }
-
-    .pillar-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 8px;
-      background: var(--red-soft);
-      color: var(--red);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .pillar-item strong {
-      display: block;
-      font-size: 1rem;
-      color: var(--navy);
-      margin-bottom: 2px;
-    }
-
-    .pillar-item span {
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.45;
-      display: block;
-    }
-
-    /* Shared section styling */
-    section.section {
-      padding: 78px 0;
-    }
-
-    .section-header {
-      max-width: 720px;
-      margin-bottom: 34px;
-    }
-
-    .section-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--red);
-      margin-bottom: 10px;
-    }
-
-    .section-kicker::before {
-      content: "";
-      width: 24px;
-      height: 2.5px;
-      background: var(--red);
-    }
-
-    .section-header h2 {
-      font-size: clamp(2rem, 3.6vw, 2.85rem);
-      color: var(--navy);
-      margin-bottom: 10px;
-    }
-
-    .section-header p {
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    /* Services filter & cards */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 40px;
-    }
-
-    .filter-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: 999px;
-      border: 1.5px solid var(--border);
-      background: #ffffff;
-      color: var(--navy);
-      font-weight: 600;
-      font-size: 0.94rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-btn:hover {
-      border-color: var(--navy);
-      background: var(--soft-alt);
-    }
-
-    .filter-btn.is-active {
-      background: var(--navy);
-      border-color: var(--navy);
-      color: #ffffff;
-    }
-
-    .filter-count {
-      font-size: 0.78rem;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: rgba(20, 28, 63, 0.08);
-      color: inherit;
-    }
-
-    .filter-btn.is-active .filter-count {
-      background: rgba(255, 255, 255, 0.18);
-    }
-
-    .family-block {
-      margin-bottom: 54px;
-    }
-
-    .family-block:last-child {
-      margin-bottom: 0;
-    }
-
-    .family-block[hidden] {
-      display: none;
-    }
-
-    .family-head {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      padding-bottom: 14px;
-      margin-bottom: 24px;
-      border-bottom: 2px solid var(--navy);
-      flex-wrap: wrap;
-    }
-
-    .family-title-wrap {
-      display: flex;
-      align-items: baseline;
-      gap: 14px;
-    }
-
-    .family-num {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 1.85rem;
-      font-weight: 700;
-      color: var(--red);
-    }
-
-    .family-head h3 {
-      font-size: 1.95rem;
-      color: var(--navy);
-    }
-
-    .family-head p {
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .services-grid--two {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .service-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: #bec7de;
-    }
-
-    .service-media {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      background: var(--soft);
-      overflow: hidden;
-    }
-
-    .service-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.35s ease;
-    }
-
-    .service-card:hover .service-media img {
-      transform: scale(1.04);
-    }
-
-    .service-tag {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: rgba(20, 28, 63, 0.88);
-      color: #ffffff;
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 4px 10px;
-      border-radius: 6px;
-      backdrop-filter: blur(4px);
-    }
-
-    .service-body {
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .service-title-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .service-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 8px;
-      background: var(--soft);
-      color: var(--navy);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-      border: 1px solid var(--border);
-    }
-
-    .service-body h4 {
-      font-size: 1.48rem;
-      color: var(--navy);
-    }
-
-    .service-desc {
-      color: var(--muted);
-      font-size: 0.96rem;
-      margin-bottom: 14px;
-      flex: 1;
-    }
-
-    .service-ideal {
-      font-size: 0.85rem;
-      color: var(--navy);
-      background: var(--soft-alt);
-      border-left: 3px solid var(--red);
-      padding: 8px 11px;
-      border-radius: 0 6px 6px 0;
-      margin-bottom: 16px;
-    }
-
-    .service-ideal strong {
-      font-weight: 700;
-    }
-
-    .service-actions {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px solid var(--soft);
-    }
-
-    .service-quote-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: var(--red);
-      cursor: pointer;
-      background: none;
-      border: 0;
-      padding: 4px 0;
-      white-space: nowrap;
-    }
-
-    .service-quote-link:hover {
-      color: var(--red-dark);
-      text-decoration: underline;
-    }
-
-    .service-wa-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 600;
-      font-size: 0.86rem;
-      color: var(--whatsapp);
-      padding: 6px 10px;
-      border-radius: 6px;
-      background: rgba(24, 134, 75, 0.08);
-      white-space: nowrap;
-      transition: background 0.2s ease;
-    }
-
-    .service-wa-link:hover {
-      background: rgba(24, 134, 75, 0.16);
-    }
-
-    /* Method section — Navy authority band */
-    .method-section {
-      background: var(--navy);
-      color: #ffffff;
-      position: relative;
-    }
-
-    .method-section .section-header h2 {
-      color: #ffffff;
-    }
-
-    .method-section .section-header p {
-      color: rgba(255, 255, 255, 0.80);
-    }
-
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-      list-style: none;
-    }
-
-    .step-card {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-top: 4px solid var(--red);
-      border-radius: var(--radius-lg);
-      padding: 24px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .step-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .step-num {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 2rem;
-      font-weight: 700;
-      color: rgba(255, 255, 255, 0.36);
-      line-height: 1;
-    }
-
-    .step-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 8px;
-      background: rgba(196, 33, 29, 0.22);
-      color: #ff8e8b;
-      display: grid;
-      place-items: center;
-    }
-
-    .step-card h3 {
-      font-size: 1.55rem;
-      color: #ffffff;
-    }
-
-    .step-card p {
-      font-size: 0.95rem;
-      color: rgba(255, 255, 255, 0.82);
-    }
-
-    .method-cta {
-      margin-top: 34px;
-      padding: 22px 26px;
-      border-radius: var(--radius-lg);
-      background: rgba(12, 17, 39, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .method-cta strong {
-      display: block;
-      font-size: 1.12rem;
-      color: #ffffff;
-    }
-
-    .method-cta span {
-      font-size: 0.95rem;
-      color: rgba(255, 255, 255, 0.78);
-    }
-
-    .method-cta-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    /* Field gallery */
-    .gallery-section {
-      background: #ffffff;
-    }
-
-    .gallery-group {
-      margin-bottom: 42px;
-    }
-
-    .gallery-group:last-child {
-      margin-bottom: 0;
-    }
-
-    .gallery-group[hidden] {
-      display: none;
-    }
-
-    .gallery-group-title {
-      font-size: 1.65rem;
-      color: var(--navy);
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .gallery-group-title::before {
-      content: "";
-      width: 10px;
-      height: 10px;
-      border-radius: 2px;
-      background: var(--red);
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
-    }
-
-    .gallery-grid--two {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .photo-card {
-      position: relative;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: var(--soft);
-      cursor: pointer;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .photo-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .photo-card-media {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-    }
-
-    .photo-card img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.35s ease;
-    }
-
-    .photo-card:hover img {
-      transform: scale(1.04);
-    }
-
-    .photo-zoom {
-      position: absolute;
-      right: 10px;
-      bottom: 10px;
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      background: rgba(20, 28, 63, 0.85);
-      color: #ffffff;
-      display: grid;
-      place-items: center;
-      opacity: 0;
-      transition: opacity 0.2s ease;
-    }
-
-    .photo-card:hover .photo-zoom {
-      opacity: 1;
-    }
-
-    .photo-card figcaption {
-      padding: 13px 16px;
-      background: #ffffff;
-      font-weight: 600;
-      color: var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .photo-card figcaption span {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    /* Quote & Contact section */
-    .contact-section {
-      background: var(--soft);
-      border-top: 1px solid var(--border);
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
-      gap: 40px;
-      align-items: start;
-    }
-
-    .contact-cards {
-      display: grid;
-      gap: 14px;
-      margin-top: 24px;
-    }
-
-    .contact-card {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding: 18px 20px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-sm);
-      transition: border-color 0.2s ease, transform 0.18s ease;
-    }
-
-    a.contact-card:hover {
-      border-color: var(--navy);
-      transform: translateX(3px);
-    }
-
-    .contact-card-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-      background: var(--soft);
-      color: var(--navy);
-    }
-
-    .contact-card-icon--red {
-      background: var(--red-soft);
-      color: var(--red);
-    }
-
-    .contact-card-icon--wa {
-      background: rgba(24, 134, 75, 0.11);
-      color: var(--whatsapp);
-    }
-
-    .contact-card-label {
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-    }
-
-    .contact-card-value {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--navy);
-      line-height: 1.3;
-    }
-
-    .contact-card-hint {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .quote-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--red);
-      border-radius: var(--radius-lg);
-      padding: 30px;
-      box-shadow: var(--shadow-md);
-    }
-
-    .quote-card h3 {
-      font-size: 1.75rem;
-      color: var(--navy);
-      margin-bottom: 6px;
-    }
-
-    .quote-card-sub {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 22px;
-    }
-
-    .quote-form {
-      display: grid;
-      gap: 16px;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-
-    .field label {
-      display: block;
-      font-weight: 600;
-      font-size: 0.92rem;
-      color: var(--navy);
-      margin-bottom: 6px;
-    }
-
-    .field input,
-    .field select,
-    .field textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: var(--radius);
-      border: 1.5px solid var(--border);
-      background: #ffffff;
-      color: var(--fg);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .field input:focus,
-    .field select:focus,
-    .field textarea:focus {
-      outline: none;
-      border-color: var(--navy);
-      box-shadow: 0 0 0 3px rgba(20, 28, 63, 0.10);
-    }
-
-    .form-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 4px;
-    }
-
-    .form-actions .btn {
-      flex: 1 1 210px;
-    }
-
-    .prepared-box {
-      margin-top: 18px;
-      padding: 16px;
-      border-radius: var(--radius);
-      background: var(--soft-alt);
-      border: 1px solid var(--border);
-    }
-
-    .prepared-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
-
-    .prepared-head strong {
-      font-size: 0.92rem;
-      color: var(--navy);
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .prepared-box textarea {
-      width: 100%;
-      padding: 12px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: #ffffff;
-      font-size: 0.92rem;
-      resize: vertical;
-    }
-
-    .status-note {
-      font-size: 0.85rem;
-      color: var(--whatsapp);
-      font-weight: 600;
-      margin-top: 8px;
-      min-height: 1.2em;
-    }
-
-    /* Footer */
-    .site-footer {
-      background: var(--navy-deep);
-      color: rgba(255, 255, 255, 0.85);
-      border-top: 4px solid var(--red);
-      padding: 52px 0 84px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 0.85fr 1fr;
-      gap: 36px;
-      padding-bottom: 36px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-logo-wrap {
-      display: inline-block;
-      background: #ffffff;
-      padding: 8px 14px;
-      border-radius: 8px;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo-wrap img {
-      height: 50px;
-      width: auto;
-      object-fit: contain;
-    }
-
-    .footer-desc {
-      max-width: 38ch;
-      font-size: 0.95rem;
-      color: rgba(255, 255, 255, 0.76);
-    }
-
-    .site-footer h4 {
-      font-size: 1.25rem;
-      color: #ffffff;
-      margin-bottom: 14px;
-    }
-
-    .footer-links {
-      list-style: none;
-      display: grid;
-      gap: 9px;
-    }
-
-    .footer-links a {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: rgba(255, 255, 255, 0.82);
-      transition: color 0.2s ease;
-    }
-
-    .footer-links a:hover {
-      color: #ffffff;
-    }
-
-    .footer-bottom {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      padding-top: 22px;
-      font-size: 0.88rem;
-      color: rgba(255, 255, 255, 0.65);
-    }
-
-    /* Floating WhatsApp action (appears smoothly after Hero) */
-    .wa-float {
-      position: fixed;
-      right: 20px;
-      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
-      z-index: 45;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--whatsapp);
-      color: #ffffff;
-      padding: 12px 18px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.94rem;
-      box-shadow: 0 12px 28px rgba(12, 17, 39, 0.28);
-      border: 2px solid #ffffff;
-      opacity: 0;
-      transform: translateY(14px);
-      pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s ease;
-    }
-
-    .wa-float.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-      pointer-events: auto;
-    }
-
-    .wa-float:hover {
-      background: var(--whatsapp-dark);
-      transform: translateY(-2px);
-    }
-
-    /* Image missing graceful fallback (active only if local image file is missing) */
-    .img-fallback-box {
-      width: 100%;
-      height: 100%;
-      min-height: 160px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 20px;
-      text-align: center;
-      background: linear-gradient(145deg, var(--navy) 0%, #1d2856 100%);
-      color: rgba(255, 255, 255, 0.88);
-    }
-
-    .img-fallback-box svg {
-      width: 34px;
-      height: 34px;
-      color: #ef5a56;
-    }
-
-    .img-fallback-box span {
-      font-weight: 600;
-      font-size: 0.92rem;
-    }
-
-    .hero-frame .img-fallback-box {
-      padding-bottom: 105px;
-    }
-
-    /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(12, 17, 39, 0.92);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-
-    .lightbox.is-open {
-      display: flex;
-    }
-
-    .lightbox-dialog {
-      position: relative;
-      max-width: 960px;
-      width: 100%;
-      background: var(--navy-deep);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      box-shadow: var(--shadow-lg);
-    }
-
-    .lightbox-media {
-      background: #080c1c;
-      display: grid;
-      place-items: center;
-      max-height: 75vh;
-    }
-
-    .lightbox-media img {
-      max-height: 75vh;
-      width: auto;
-      max-width: 100%;
-      object-fit: contain;
-    }
-
-    .lightbox-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 14px 18px;
-      color: #ffffff;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .lightbox-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .icon-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      display: grid;
-      place-items: center;
-      cursor: pointer;
-    }
-
-    .icon-btn:hover {
-      background: rgba(255, 255, 255, 0.18);
-    }
-
-    /* Responsive breakpoints */
-    @media (max-width: 1120px) {
-      .main-nav {
-        gap: 18px;
-      }
-    }
-
-    @media (max-width: 1060px) {
-      .hero-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .pillars-grid,
-      .steps-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .services-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 980px) {
-      .main-nav,
-      .header-cta {
-        display: none;
-      }
-
-      .nav-toggle {
-        display: inline-flex;
-      }
-
-      .topbar-meta {
-        display: none;
-      }
-
-      .topbar-inner {
-        justify-content: center;
-      }
-    }
-
-    @media (max-width: 640px) {
-      section.section {
-        padding: 56px 0;
-      }
-
-      .hero {
-        padding: 40px 0 52px;
-      }
-
-      .eyebrow {
-        font-size: 0.72rem;
-        letter-spacing: 0.06em;
-        padding: 6px 12px;
-      }
-
-      .pillars-grid,
-      .steps-grid,
-      .services-grid,
-      .services-grid--two,
-      .gallery-grid,
-      .gallery-grid--two,
-      .form-row,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .quote-card {
-        padding: 22px 18px;
-      }
-
-      .hero-badge {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .wa-float-label {
-        display: none;
-      }
-
-      .wa-float {
-        width: 56px;
-        height: 56px;
-        padding: 0;
-        justify-content: center;
-      }
-    }
-    :where(img) { height: auto; }
-    :focus-visible { outline: 3px solid #e85854; outline-offset: 3px; }
-    .skip-link { position: absolute; left: 12px; top: -80px; z-index: 100; background: #fff; color: var(--navy); padding: 10px 16px; font-weight: 700; }
-    .skip-link:focus { top: 12px; }
-    @media (max-width: 600px) { .field input, .field select, .field textarea { font-size: 16px; } }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; animation: none !important; }
-    }
-    .site-header { top: env(safe-area-inset-top, 0px); }
-    :root { padding-top: env(safe-area-inset-top, 0px); }
-    /* Accueil : grande photo pleine largeur */
-    .hero { padding: 0; background: var(--navy-deep); }
-    .hero-frame { aspect-ratio: auto; height: 100%; border: 0; border-radius: 0; box-shadow: none; }
-    @media (min-width: 981px) {
-      .hero-grid { display: flex; align-items: center; position: static; min-height: max(620px, 78vh); }
-      .hero-grid > div:first-child { position: relative; z-index: 2; max-width: 540px; padding: 64px 0; }
-      .hero-media { position: absolute; top: 0; right: 0; bottom: 0; width: 76%; }
-      .hero-frame::after { background: linear-gradient(90deg, var(--navy-deep) 0%, rgba(12,17,39,0.75) 22%, rgba(12,17,39,0) 48%); }
-      .hero-badge { left: auto; right: 28px; bottom: 28px; max-width: 480px; }
-    }
-    @media (max-width: 980px) {
-      .hero-grid { display: flex; flex-direction: column; gap: 28px; width: 100%; padding-bottom: 44px; }
-      .hero-grid > div:first-child { order: 2; padding: 0 20px; }
-      .hero-media { order: 1; width: 100%; }
-      .hero-frame { height: clamp(260px, 62vw, 520px); }
-      .hero-badge { display: none; }
-    }
-  </style>
+<meta charset="utf-8">
+<title>Librairie Touba Darou Rahim</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f3f8fe;--surface:#fff;--soft:#e2eefb;--text:#17194a;--muted:#4a5086;--primary:#2e3192;--on-primary:#fff;--accent:#00a0e9;--line:#cfdcf0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b0d2e;--surface:#14174a;--soft:#1b1f5e;--text:#eaf0ff;--muted:#a9b6e6;--primary:#7daee2;--on-primary:#0b0d2e;--accent:#2cb6f5;--line:#2b3084}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b0d2e;--surface:#14174a;--soft:#1b1f5e;--text:#eaf0ff;--muted:#a9b6e6;--primary:#7daee2;--on-primary:#0b0d2e;--accent:#2cb6f5;--line:#2b3084}
+html{scroll-padding-top:6rem;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 "Trebuchet MS","Segoe UI",Tahoma,system-ui,sans-serif}
+h1,h2,h3{font-family:"Arial Rounded MT Bold","Nunito","Trebuchet MS",Tahoma,sans-serif;line-height:1.2;margin:0;color:var(--primary)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.25em;flex:none}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.top{background:var(--primary);color:var(--on-primary);font-size:.9rem;text-align:center;padding:.35rem 1rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.5rem 1.25rem;max-width:1120px;margin:0 auto}
+.logo-link{display:inline-flex;align-items:center;text-decoration:none}
+.logo-svg{display:block;height:44px;width:auto;border-radius:.45rem}
+nav{display:flex;gap:.9rem;align-items:center}
+nav a{text-decoration:none;font-weight:600;color:var(--muted)}
+nav a:hover{color:var(--primary)}
+.lang{display:flex;border:1.5px solid var(--primary);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--primary);font:inherit;font-weight:700;font-size:.85rem;padding:.3rem .6rem;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary)}
+#theme{border:1.5px solid var(--primary);background:transparent;color:var(--primary);border-radius:50%;width:2.3rem;height:2.3rem;display:grid;place-items:center;cursor:pointer;padding:0}
+#theme .sun{display:none}
+:root[data-theme="dark"] #theme .sun{display:block}:root[data-theme="dark"] #theme .moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #theme .sun{display:block}:root:not([data-theme="light"]) #theme .moon{display:none}}
+@media(max-width:700px){nav a.l{display:none}}
+.hero{padding:2.5rem 0 2rem;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem)}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:34rem}
+.hero-logo-card{background:#8ab9e6;border-radius:1rem;border:3px solid var(--accent);padding:1.25rem;box-shadow:0 12px 28px rgba(46,49,146,.18);display:grid;place-items:center;justify-self:center;width:100%;max-width:390px}
+.hero-logo-card svg{width:100%;height:auto;display:block}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{display:inline-flex;gap:.5rem;align-items:center;text-decoration:none;font:inherit;font-weight:700;padding:.7rem 1.2rem;border-radius:.6rem;border:2px solid var(--primary);cursor:pointer}
+.btn.p{background:var(--primary);color:var(--on-primary)}
+.btn.w{background:#25D366;border-color:#25D366;color:#0b2916;font-weight:800;box-shadow:0 4px 12px rgba(37,211,102,.32);transition:transform .15s ease,filter .15s ease}
+.btn.w:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.band{margin-top:2rem;display:flex;gap:1rem;overflow-x:auto;padding:.5rem 1.25rem 1rem;max-width:1120px;margin-inline:auto;scroll-snap-type:x proximity}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+.cover{flex:none;width:136px;aspect-ratio:2/3;border-radius:.35rem .65rem .65rem .35rem;position:relative;overflow:hidden;background:var(--surface);box-shadow:-3px 6px 14px rgba(11,13,46,.28);scroll-snap-align:start;transition:transform .2s ease,box-shadow .2s ease}
+.cover:hover{transform:translateY(-4px);box-shadow:-4px 10px 20px rgba(11,13,46,.36)}
+.cover::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0%,rgba(255,255,255,.22) 5%,rgba(0,0,0,.08) 9%,transparent 16%);border-radius:inherit}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover.fit{background:linear-gradient(180deg,#14174a,#0b0d2e)}
+.cover.fit::after{display:none}
+.cover.fit img{object-fit:contain}
+.controls{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.search-box{flex:1 1 240px;max-width:360px}
+.search-box input{width:100%;font:inherit;color:var(--text);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:.55rem 1rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.filters button{border:1.5px solid var(--line);background:var(--surface);color:var(--muted);font:inherit;font-weight:700;font-size:.85rem;padding:.4rem .85rem;border-radius:999px;cursor:pointer;transition:all .15s ease}
+.filters button:hover{border-color:var(--primary);color:var(--primary)}
+.filters button[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.form-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.2rem}
+.form-status{display:none;padding:.75rem .9rem;border-radius:.5rem;font-size:.92rem;font-weight:600;background:var(--soft);color:var(--primary);border:1.5px solid var(--accent)}
+.form-status.show{display:block}
+section{padding:3rem 0}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin-bottom:.5rem}
+.lead{color:var(--muted);max-width:38rem;margin:0 0 1.8rem}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1.6rem 1.1rem}
+.bk{text-align:center}.bk .cover{width:100%;margin:0 auto .6rem}
+.bk h3{font-size:.92rem;font-family:inherit;line-height:1.3}.bk small{color:var(--muted);display:block;font-size:.8rem;margin-top:.2rem}
+.tag{display:inline-block;margin-top:.35rem;font-size:.72rem;background:var(--soft);color:var(--primary);border-radius:999px;padding:.1rem .6rem;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem}
+.rayons-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem;padding-bottom:1.4rem;border-bottom:1px solid var(--line);margin-bottom:2.2rem}
+.rayons-kicker{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);font-weight:700;margin-bottom:.3rem}
+.rayons-head h2{margin:0}
+.rayons-head .lead{margin:0;max-width:30rem}
+.rayons-layout{display:grid;grid-template-columns:5fr 7fr;gap:2.5rem;align-items:start}
+@media(max-width:860px){.rayons-layout{grid-template-columns:1fr;gap:2rem}}
+.rayon-lead{background:var(--surface);border:1px solid var(--line);border-radius:.35rem;overflow:hidden}
+.rayon-lead-media{position:relative;aspect-ratio:16/10;background:var(--bg);overflow:hidden;border-bottom:1px solid var(--line)}
+.rayon-lead-media svg{width:100%;height:100%;display:block}
+.rayon-badge{position:absolute;bottom:.65rem;inset-inline-start:.65rem;background:var(--primary);color:var(--on-primary);font-size:.75rem;font-weight:700;padding:.25rem .6rem;border-radius:.2rem;letter-spacing:.02em}
+.rayon-lead-body{padding:1.4rem}
+.rayon-lead-body h3{font-size:1.22rem;margin:0 0 .55rem}
+.rayon-lead-body p{margin:0 0 1.1rem;color:var(--muted);font-size:.96rem}
+.rayon-cta{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.92rem;color:var(--primary);text-decoration:none;border-bottom:1.5px solid transparent;padding-bottom:2px;transition:border-color .18s ease,gap .18s ease}
+.rayon-cta:hover{border-bottom-color:var(--primary);gap:.65rem}
+.rayons-index{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.rayon-item{display:grid;grid-template-columns:2.2rem 1fr auto;gap:.9rem;align-items:baseline;padding:1.15rem .4rem;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:background-color .18s ease}
+.rayon-item:hover{background:var(--surface)}
+.rayon-num{font-size:.82rem;font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+.rayon-item h3{font-size:1.05rem;margin:0 0 .25rem;color:var(--primary)}
+.rayon-item p{margin:0;color:var(--muted);font-size:.93rem}
+.rayon-arr{color:var(--muted);font-weight:700;padding-inline:0 .35rem;transition:transform .18s ease,color .18s ease}
+.rayon-item:hover .rayon-arr{color:var(--primary);transform:translateX(4px)}
+[dir="rtl"] .rayon-item:hover .rayon-arr{transform:translateX(-4px)}
+.about{background:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.about ul{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.about li{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;padding:.9rem 1rem}
+.about li b{color:var(--primary);display:block}
+.row{display:flex;gap:.7rem;align-items:flex-start;margin:0 0 1rem}
+.row small{display:block;color:var(--muted)}
+.row a{font-weight:700;color:var(--primary)}
+form{display:grid;gap:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:.8rem;padding:1.3rem;align-content:start}
+label{font-weight:600;font-size:.95rem}
+input,textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1.5px solid var(--line);border-radius:.45rem;padding:.6rem .7rem}
+textarea{min-height:110px;resize:vertical}
+footer{background:var(--primary);color:var(--on-primary);padding:1.5rem 0;text-align:center;font-size:.95rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="ltdr-logo" viewBox="0 0 420 150">
+  <rect width="420" height="150" rx="14" fill="#8ab9e6"/>
+  <g transform="translate(36,12)">
+    <!-- Minaret behind T -->
+    <g fill="none" stroke="#2e3192" stroke-width="2" opacity="0.85">
+      <path d="M114,42 L114,18 L120,10 L126,18 L126,42"/>
+      <line x1="120" y1="10" x2="120" y2="3"/>
+      <rect x="108" y="42" width="24" height="16"/>
+      <rect x="102" y="58" width="36" height="44"/>
+      <path d="M112,72 h6 v10 h-6 z M122,72 h6 v10 h-6 z"/>
+    </g>
+    <!-- Stylized L + Fountain pen -->
+    <path d="M22,94 C28,50 40,28 58,28 C66,28 70,34 66,42 L58,40 C52,40 44,58 38,88 L72,88 L68,98 L18,98 Z" fill="#ffffff" stroke="#2e3192" stroke-width="3"/>
+    <path d="M22,96 L64,26 L72,31 L30,100 Z" fill="#2e3192"/>
+    <polygon points="18,104 22,94 31,99" fill="#00a0e9"/>
+    <!-- T -->
+    <text x="90" y="97" font-family="Arial Black,Impact,sans-serif" font-size="82" font-weight="900" fill="#2e3192" stroke="#ffffff" stroke-width="4" paint-order="stroke">T</text>
+    <!-- D -->
+    <text x="150" y="97" font-family="Arial Black,Impact,sans-serif" font-size="82" font-weight="900" fill="#2e3192" stroke="#ffffff" stroke-width="4" paint-order="stroke">D</text>
+    <!-- R -->
+    <text x="218" y="97" font-family="Arial Black,Impact,sans-serif" font-size="82" font-weight="900" fill="#2e3192" stroke="#ffffff" stroke-width="4" paint-order="stroke">R</text>
+    <!-- Open sky-blue book beside R -->
+    <path d="M288,36 Q306,42 320,38 L320,94 Q306,98 288,92 Z" fill="#00a0e9" stroke="#2e3192" stroke-width="2.5"/>
+    <line x1="293" y1="48" x2="314" y2="49" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <line x1="293" y1="58" x2="314" y2="59" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <line x1="293" y1="68" x2="314" y2="69" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <!-- Brand name -->
+    <text x="174" y="124" text-anchor="middle" font-family="Arial Black,Segoe UI,sans-serif" font-size="22" font-weight="900" fill="#2e3192">Librairie Touba Darou Rahim</text>
+  </g>
+</symbol>
+</defs></svg>
 
-  <!-- Barre d'information rapide -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div class="topbar-meta">
-        <span class="topbar-item">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            <path d="m9 12 2 2 4-4"/>
-          </svg>
-          Sécurité privée au Sénégal
-        </span>
-        <span class="topbar-item">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="9"/>
-            <path d="M12 7v5l3 2"/>
-          </svg>
-          Intervention &amp; veille 24h/24 – 7j/7
-        </span>
+<div class="top" data-t="top"></div>
+<header>
+  <div class="bar">
+    <a class="logo-link" href="#top" aria-label="Librairie Touba Darou Rahim">
+      <img class="logo-svg" src="logo.png" alt="Librairie Touba Darou Rahim" style="height:46px;width:auto;border-radius:.45rem;object-fit:cover;display:block;">
+    </a>
+    <nav>
+      <a class="l" href="#livres" data-t="nav_books"></a>
+      <a class="l" href="#apropos" data-t="nav_about"></a>
+      <a class="l" href="#contact" data-t="nav_contact"></a>
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">عربي</button>
       </div>
-      <div class="topbar-actions">
-        <a class="topbar-link" href="tel:+221765889698">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          +221 76 588 96 98
-        </a>
-        <a class="topbar-link topbar-link--wa" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener">
-          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-          </svg>
-          WhatsApp Direct
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- En-tête principal -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Sama Sécurité — Retour en haut">
-        <img src="images/img01.jpg" width="500" height="500" decoding="async" alt="Sama Sécurité" data-fallback="logo">
-      </a>
-
-      <nav class="main-nav" aria-label="Navigation principale">
-        <a href="#services">Services</a>
-        <a href="#methode">Notre méthode</a>
-        <a href="#photos">Sur le terrain</a>
-        <a href="#devis">Devis &amp; Contact</a>
-      </nav>
-
-      <div class="header-cta">
-        <a class="phone-pill" href="tel:+221765889698" aria-label="Appeler le 76 588 96 98">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          76 588 96 98
-        </a>
-        <a class="btn btn-primary btn-sm" href="#devis">
-          Demander un devis
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14"/>
-            <path d="m12 5 7 7-7 7"/>
-          </svg>
-        </a>
-      </div>
-
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Ouvrir le menu">
-        <svg class="icon-lg" id="navToggleIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="4" y1="6" x2="20" y2="6"/>
-          <line x1="4" y1="12" x2="20" y2="12"/>
-          <line x1="4" y1="18" x2="20" y2="18"/>
-        </svg>
+      <button id="theme" type="button" aria-label="Thème">
+        <svg class="i moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        <svg class="i sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
       </button>
-    </div>
+    </nav>
+  </div>
+</header>
 
-    <div class="mobile-drawer" id="mobileDrawer">
-      <div class="container">
-        <nav aria-label="Navigation mobile">
-          <a href="#services">Nos services</a>
-          <a href="#methode">Comment nous travaillons</a>
-          <a href="#photos">Sur le terrain</a>
-          <a href="#devis">Demander un devis</a>
-        </nav>
-        <div class="mobile-drawer-actions">
-          <a class="btn btn-outline-navy" href="tel:+221765889698">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            Appeler : 76 588 96 98
-          </a>
-          <a class="btn btn-whatsapp" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-            </svg>
-            Écrire sur WhatsApp
-          </a>
-        </div>
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1 data-t="h1"></h1>
+      <p data-t="hero_p"></p>
+      <div class="btns">
+        <a class="btn p" href="#livres"><svg class="i"><use href="#i-book"/></svg><span data-t="btn_books"></span></a>
+        <a class="btn w" href="https://wa.me/221771032476" target="_blank" rel="noopener noreferrer"><span data-t="btn_wa"></span></a>
       </div>
     </div>
-  </header>
-
-  <main id="contenu" tabindex="-1">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">
-            <span class="eyebrow-bar" aria-hidden="true"></span>
-            Sécurité privée • Sénégal • 24h/7j
-          </span>
-          <h1>Votre site est entre de bonnes mains</h1>
-          <p class="hero-lead">
-            Sama Sécurité protège vos résidences, entreprises, personnalités et événements grâce à des agents en uniforme, des patrouilles véhiculées et des dispositifs techniques fiables.
-          </p>
-          <ul class="hero-points">
-            <li>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                <path d="m9 12 2 2 4-4"/>
-              </svg>
-              Agents encadrés en uniforme
-            </li>
-            <li>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"/>
-                <path d="M12 7v5l3 2"/>
-              </svg>
-              Patrouilles et intervention 24h/7j
-            </li>
-            <li>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                <path d="M14 2v6h6"/>
-                <path d="m9 15 2 2 4-4"/>
-              </svg>
-              Audit préalable et devis clair
-            </li>
-          </ul>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#devis">
-              Demander un devis
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14"/>
-                <path d="m12 5 7 7-7 7"/>
-              </svg>
-            </a>
-            <a class="btn btn-whatsapp" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20des%20informations%20sur%20vos%20services." target="_blank" rel="noopener">
-              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-              </svg>
-              WhatsApp • 76 588 96 98
-            </a>
-            <a class="btn btn-outline-light" href="tel:+221765889698">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-              Appeler
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-media">
-          <div class="hero-frame">
-            <img src="images/img02.webp" width="1400" height="788" decoding="async" fetchpriority="high" srcset="images/img02-800.webp 800w, images/img02.webp 1400w" sizes="(max-width: 980px) 100vw, 75vw" alt="Deux agents Sama Sécurité en patrouille" data-fallback="photo">
-            <div class="hero-badge">
-              <div>
-                <div class="hero-badge-title">Équipes prêtes à intervenir</div>
-                <div class="hero-badge-sub">Résidences, bureaux, hôtels et grands rassemblements</div>
-              </div>
-              <a class="hero-badge-link" href="#services">
-                Voir les services
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="m9 18 6-6-6-6"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bandeau de compréhension immédiate -->
-    <div class="pillars-bar">
-      <div class="container pillars-grid">
-        <div class="pillar-item">
-          <div class="pillar-icon" aria-hidden="true">
-            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-              <polyline points="9 22 9 12 15 12 15 22"/>
-            </svg>
-          </div>
-          <div>
-            <strong>Particuliers &amp; Villas</strong>
-            <span>Gardiennage permanent et rondes de nuit pour votre tranquillité.</span>
-          </div>
-        </div>
-
-        <div class="pillar-item">
-          <div class="pillar-icon" aria-hidden="true">
-            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2"/>
-              <path d="M9 22V12h6v10"/>
-              <path d="M8 8h.01"/>
-              <path d="M12 8h.01"/>
-              <path d="M16 8h.01"/>
-            </svg>
-          </div>
-          <div>
-            <strong>Entreprises &amp; Hôtels</strong>
-            <span>Accueil, contrôle d’accès par badge et vidéosurveillance ciblée.</span>
-          </div>
-        </div>
-
-        <div class="pillar-item">
-          <div class="pillar-icon" aria-hidden="true">
-            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-              <circle cx="9" cy="7" r="4"/>
-              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-            </svg>
-          </div>
-          <div>
-            <strong>VIP &amp; Événements</strong>
-            <span>Protection rapprochée et encadrement des sommets, concerts et stades.</span>
-          </div>
-        </div>
-
-        <div class="pillar-item">
-          <div class="pillar-icon" aria-hidden="true">
-            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-          </div>
-          <div>
-            <strong>Ligne Directe &amp; WhatsApp</strong>
-            <span>Contact simple et rapide au 76 588 96 98, 24h/24 et 7j/7.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Présentation des services -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Nos services</span>
-          <h2>Une offre claire, organisée selon votre besoin</h2>
-          <p>Toutes nos prestations sont réparties en trois pôles simples à comprendre. Sélectionnez un service pour demander un devis en un clic.</p>
-        </div>
-
-        <div class="filter-bar" role="tablist" aria-label="Filtrer les services par catégorie">
-          <button class="filter-btn is-active" type="button" data-service-filter="all" aria-pressed="true">
-            Tous les services <span class="filter-count">9</span>
-          </button>
-          <button class="filter-btn" type="button" data-service-filter="humaine" aria-pressed="false">
-            Surveillance humaine <span class="filter-count">4</span>
-          </button>
-          <button class="filter-btn" type="button" data-service-filter="protection" aria-pressed="false">
-            Protection et intervention <span class="filter-count">3</span>
-          </button>
-          <button class="filter-btn" type="button" data-service-filter="techno" aria-pressed="false">
-            Technologie et conseil <span class="filter-count">2</span>
-          </button>
-        </div>
-
-        <!-- Famille 01 : Surveillance humaine -->
-        <div class="family-block" id="humaine" data-family="humaine">
-          <div class="family-head">
-            <div class="family-title-wrap">
-              <span class="family-num">01</span>
-              <h3>Surveillance humaine</h3>
-            </div>
-            <p>La présence quotidienne et dissuasive sur vos sites.</p>
-          </div>
-
-          <div class="services-grid services-grid--two">
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img03.webp" width="800" height="450" decoding="async" alt="Gardiennage" data-fallback="photo">
-                <span class="service-tag">Surveillance humaine</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                    </svg>
-                  </div>
-                  <h4>Gardiennage</h4>
-                </div>
-                <p class="service-desc">Présence permanente d’agents sur site pour contrôler les entrées et sorties, veiller sur les biens et tenir le registre quotidien.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> résidences, villas, bureaux, chantiers et entrepôts.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Gardiennage">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Gardiennage." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img04.webp" width="800" height="450" decoding="async" alt="Accueil et contrôle d’accès" data-fallback="photo">
-                <span class="service-tag">Surveillance humaine</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="3" y="4" width="18" height="16" rx="2"/>
-                      <circle cx="9" cy="10" r="2"/>
-                      <path d="M15 8h2"/>
-                      <path d="M15 12h2"/>
-                      <path d="M7 16h10"/>
-                    </svg>
-                  </div>
-                  <h4>Accueil et contrôle d’accès</h4>
-                </div>
-                <p class="service-desc">Orientation des visiteurs, vérification rigoureuse des badges et contrôle de sécurité à l’entrée de vos bâtiments.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> sièges sociaux, hôtels, institutions et immeubles de bureaux.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Accueil et contrôle d’accès">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Accueil%20et%20contr%C3%B4le%20d%E2%80%99acc%C3%A8s." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img05.webp" width="800" height="450" decoding="async" alt="Rondes et patrouilles 24h/7j" data-fallback="photo">
-                <span class="service-tag">Surveillance humaine</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <circle cx="12" cy="12" r="9"/>
-                      <circle cx="12" cy="12" r="3"/>
-                      <path d="M12 3v3"/>
-                      <path d="M12 18v3"/>
-                      <path d="M3 12h3"/>
-                      <path d="M18 12h3"/>
-                    </svg>
-                  </div>
-                  <h4>Rondes et patrouilles 24h/7j</h4>
-                </div>
-                <p class="service-desc">Passages réguliers et aléatoires effectués par nos équipes véhiculées pour vérifier vos installations, de jour comme de nuit.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> zones d’activités, résidences, parkings et sites étendus.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Rondes et patrouilles 24h/7j">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Rondes%20et%20patrouilles%2024h%2F7j." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img06.webp" width="800" height="450" decoding="async" alt="Agents cynophiles" data-fallback="photo">
-                <span class="service-tag">Surveillance humaine</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                      <circle cx="12" cy="11" r="2.5"/>
-                    </svg>
-                  </div>
-                  <h4>Agents cynophiles</h4>
-                </div>
-                <p class="service-desc">Maîtres-chiens entraînés pour renforcer la dissuasion, détecter toute intrusion et sécuriser les grands périmètres.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> sites logistiques, entrepôts, grands domaines et surveillance de nuit.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Agents cynophiles">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Agents%20cynophiles." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- Famille 02 : Protection et intervention -->
-        <div class="family-block" id="protection" data-family="protection">
-          <div class="family-head">
-            <div class="family-title-wrap">
-              <span class="family-num">02</span>
-              <h3>Protection et intervention</h3>
-            </div>
-            <p>Pour les personnes, les alertes et les grands rassemblements.</p>
-          </div>
-
-          <div class="services-grid">
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img07.webp" width="800" height="450" decoding="async" alt="Intervention" data-fallback="photo">
-                <span class="service-tag">Protection &amp; intervention</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-                    </svg>
-                  </div>
-                  <h4>Intervention</h4>
-                </div>
-                <p class="service-desc">Une unité mobile dédiée prête à se déplacer rapidement sur les lieux pour répondre aux alertes et sécuriser la situation.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> levée de doute sur alarme, urgences et renforts rapides.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Intervention">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Intervention." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img08.webp" width="800" height="450" decoding="async" alt="Protection rapprochée" data-fallback="photo">
-                <span class="service-tag">Protection &amp; intervention</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                      <circle cx="9" cy="7" r="4"/>
-                      <polyline points="16 11 18 13 22 9"/>
-                    </svg>
-                  </div>
-                  <h4>Protection rapprochée</h4>
-                </div>
-                <p class="service-desc">Accompagnement discret, méthodique et sécurisé des personnalités et dirigeants, de l’aéroport jusqu’à l’hôtel et aux rendez-vous.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> personnalités, dirigeants, invités et délégations.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Protection rapprochée">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Protection%20rapproch%C3%A9e." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img09.webp" width="800" height="450" decoding="async" alt="Sécurité événementielle" data-fallback="photo">
-                <span class="service-tag">Protection &amp; intervention</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                      <circle cx="9" cy="7" r="4"/>
-                      <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-                      <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                    </svg>
-                  </div>
-                  <h4>Sécurité événementielle</h4>
-                </div>
-                <p class="service-desc">Encadrement des stades, concerts et sommets : filtrage du public, sécurisation des accès et gestion fluide des foules.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> sommets, concerts, stades, galas et cérémonies officielles.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Sécurité événementielle">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20S%C3%A9curit%C3%A9%20%C3%A9v%C3%A9nementielle." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- Famille 03 : Technologie et conseil -->
-        <div class="family-block" id="techno" data-family="techno">
-          <div class="family-head">
-            <div class="family-title-wrap">
-              <span class="family-num">03</span>
-              <h3>Technologie et conseil</h3>
-            </div>
-            <p>Pour prévoir les risques et équiper vos sites.</p>
-          </div>
-
-          <div class="services-grid services-grid--two">
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img10.webp" width="800" height="450" decoding="async" alt="Vidéosurveillance" data-fallback="photo">
-                <span class="service-tag">Technologie &amp; conseil</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="m22 8-6 4 6 4V8Z"/>
-                      <rect x="2" y="6" width="14" height="12" rx="2"/>
-                    </svg>
-                  </div>
-                  <h4>Vidéosurveillance</h4>
-                </div>
-                <p class="service-desc">Installation, positionnement stratégique et réglage de caméras pour assurer une couverture claire de vos zones sensibles.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> commerces, villas, immeubles et sites professionnels.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Vidéosurveillance">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Vid%C3%A9osurveillance." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <article class="service-card">
-              <div class="service-media">
-                <img loading="lazy" src="images/img11.webp" width="800" height="450" decoding="async" alt="Audit et conseil" data-fallback="photo">
-                <span class="service-tag">Technologie &amp; conseil</span>
-              </div>
-              <div class="service-body">
-                <div class="service-title-row">
-                  <div class="service-icon" aria-hidden="true">
-                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
-                      <rect x="9" y="3" width="6" height="4" rx="1"/>
-                      <path d="m9 14 2 2 4-4"/>
-                    </svg>
-                  </div>
-                  <h4>Audit et conseil</h4>
-                </div>
-                <p class="service-desc">Étude approfondie des accès, du périmètre, des horaires et des points vulnérables pour bâtir un plan de protection sur mesure.</p>
-                <p class="service-ideal"><strong>Idéal pour :</strong> nouveau site, réorganisation et optimisation de la sécurité.</p>
-                <div class="service-actions">
-                  <button class="service-quote-link" type="button" data-select-service="Audit et conseil">
-                    Demander ce service
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M5 12h14"/>
-                      <path d="m12 5 7 7-7 7"/>
-                    </svg>
-                  </button>
-                  <a class="service-wa-link" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20Audit%20et%20conseil." target="_blank" rel="noopener">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                    </svg>
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Méthode en 4 étapes -->
-    <section class="section method-section" id="methode">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Notre méthode</span>
-          <h2>Comment nous travaillons</h2>
-          <p>Un fonctionnement transparent en quatre étapes, de votre premier appel jusqu’à la prise de poste sur votre site.</p>
-        </div>
-
-        <ol class="steps-grid">
-          <li class="step-card">
-            <div class="step-top">
-              <span class="step-num">01</span>
-              <div class="step-icon" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-                </svg>
-              </div>
-            </div>
-            <h3>Votre demande</h3>
-            <p>Vous décrivez votre site ou votre événement par téléphone, via WhatsApp au 76 588 96 98 ou depuis notre formulaire.</p>
-          </li>
-
-          <li class="step-card">
-            <div class="step-top">
-              <span class="step-num">02</span>
-              <div class="step-icon" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="11" cy="11" r="8"/>
-                  <path d="m21 21-4.35-4.35"/>
-                </svg>
-              </div>
-            </div>
-            <h3>Visite et audit</h3>
-            <p>Nous étudions les lieux sur place, les points d’accès, la configuration du périmètre et les risques spécifiques.</p>
-          </li>
-
-          <li class="step-card">
-            <div class="step-top">
-              <span class="step-num">03</span>
-              <div class="step-icon" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <path d="M14 2v6h6"/>
-                  <line x1="8" y1="13" x2="16" y2="13"/>
-                  <line x1="8" y1="17" x2="13" y2="17"/>
-                </svg>
-              </div>
-            </div>
-            <h3>Proposition</h3>
-            <p>Vous recevez une proposition claire détaillant les effectifs recommandés, les horaires d’intervention et le devis.</p>
-          </li>
-
-          <li class="step-card">
-            <div class="step-top">
-              <span class="step-num">04</span>
-              <div class="step-icon" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                  <path d="m9 12 2 2 4-4"/>
-                </svg>
-              </div>
-            </div>
-            <h3>Mise en place</h3>
-            <p>Nos agents prennent leur service selon des consignes précises, avec un suivi opérationnel permanent.</p>
-          </li>
-        </ol>
-
-        <div class="method-cta">
-          <div>
-            <strong>Besoin d’une étude ou d’une mise en place rapide ?</strong>
-            <span>Échangez directement avec un responsable au 76 588 96 98 (appel ou WhatsApp).</span>
-          </div>
-          <div class="method-cta-buttons">
-            <a class="btn btn-whatsapp" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20planifier%20un%20audit%20ou%20un%20devis." target="_blank" rel="noopener">
-              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-              </svg>
-              Discuter sur WhatsApp
-            </a>
-            <a class="btn btn-outline-light" href="tel:+221765889698">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-              Appeler le 76 588 96 98
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sur le terrain (Galerie) -->
-    <section class="section gallery-section" id="photos">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Présence opérationnelle</span>
-          <h2>Sur le terrain</h2>
-          <p>Découvrez nos agents, nos véhicules et nos équipes en situation réelle sur des sites privés, hôteliers et événementiels.</p>
-        </div>
-
-        <div class="filter-bar" role="tablist" aria-label="Filtrer la galerie photo">
-          <button class="filter-btn is-active" type="button" data-gallery-filter="all" aria-pressed="true">
-            Toutes les photos <span class="filter-count">8</span>
-          </button>
-          <button class="filter-btn" type="button" data-gallery-filter="equipes" aria-pressed="false">
-            Équipes et moyens <span class="filter-count">2</span>
-          </button>
-          <button class="filter-btn" type="button" data-gallery-filter="controle" aria-pressed="false">
-            Contrôle et patrouille <span class="filter-count">3</span>
-          </button>
-          <button class="filter-btn" type="button" data-gallery-filter="evenements" aria-pressed="false">
-            Événements <span class="filter-count">3</span>
-          </button>
-        </div>
-
-        <div class="gallery-group" data-gallery-group="equipes">
-          <h3 class="gallery-group-title">Nos équipes et moyens</h3>
-          <div class="gallery-grid gallery-grid--two">
-            <figure class="photo-card" data-lightbox-src="images/img12.webp" tabindex="0" data-lightbox-caption="Prise de service">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img12.webp" width="900" height="506" decoding="async" alt="Prise de service" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Prise de service <span>Équipes</span></figcaption>
-            </figure>
-
-            <figure class="photo-card" data-lightbox-src="images/img13.webp" tabindex="0" data-lightbox-caption="Nos véhicules">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img13.webp" width="900" height="506" decoding="async" alt="Nos véhicules" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Nos véhicules <span>Moyens mobiles</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="gallery-group" data-gallery-group="controle">
-          <h3 class="gallery-group-title">Contrôle et patrouille</h3>
-          <div class="gallery-grid">
-            <figure class="photo-card" data-lightbox-src="images/img14.webp" tabindex="0" data-lightbox-caption="Contrôle à l’entrée">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img14.webp" width="900" height="506" decoding="async" alt="Contrôle à l’entrée" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Contrôle à l’entrée <span>Filtrage</span></figcaption>
-            </figure>
-
-            <figure class="photo-card" data-lightbox-src="images/img15.webp" tabindex="0" data-lightbox-caption="Poste de garde">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img15.webp" width="900" height="506" decoding="async" alt="Poste de garde" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Poste de garde <span>Surveillance</span></figcaption>
-            </figure>
-
-            <figure class="photo-card" data-lightbox-src="images/img16.webp" tabindex="0" data-lightbox-caption="Patrouille">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img16.webp" width="900" height="506" decoding="async" alt="Patrouille" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Patrouille <span>Rondes 24h/7j</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="gallery-group" data-gallery-group="evenements">
-          <h3 class="gallery-group-title">Événements</h3>
-          <div class="gallery-grid">
-            <figure class="photo-card" data-lightbox-src="images/img17.webp" tabindex="0" data-lightbox-caption="Sécurité d’un sommet">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img17.webp" width="900" height="506" decoding="async" alt="Sécurité d’un sommet" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Sécurité d’un sommet <span>Protocole</span></figcaption>
-            </figure>
-
-            <figure class="photo-card" data-lightbox-src="images/img18.webp" tabindex="0" data-lightbox-caption="Concert">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img18.webp" width="900" height="506" decoding="async" alt="Concert" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Concert <span>Gestion des foules</span></figcaption>
-            </figure>
-
-            <figure class="photo-card" data-lightbox-src="images/img19.webp" tabindex="0" data-lightbox-caption="Entrée d’hôtel">
-              <div class="photo-card-media">
-                <img loading="lazy" src="images/img19.webp" width="900" height="675" decoding="async" alt="Entrée d’hôtel" data-fallback="photo">
-                <span class="photo-zoom" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"/>
-                    <path d="m21 21-4.3-4.3"/>
-                    <path d="M11 8v6"/>
-                    <path d="M8 11h6"/>
-                  </svg>
-                </span>
-              </div>
-              <figcaption>Entrée d’hôtel <span>Accueil sécurisé</span></figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact et Devis -->
-    <section class="section contact-section" id="devis">
-      <div class="container contact-grid">
-        <div>
-          <div class="section-header" style="margin-bottom: 18px;">
-            <span class="section-kicker">Contact &amp; Devis</span>
-            <h2>Parlons de votre sécurité</h2>
-            <p>Contactez-nous directement par téléphone ou sur WhatsApp au <strong>76 588 96 98</strong>, ou envoyez votre demande via le formulaire.</p>
-          </div>
-
-          <div class="contact-cards">
-            <a class="contact-card" href="tel:+221765889698">
-              <div class="contact-card-icon contact-card-icon--red" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-card-label">Téléphone (Appel direct)</div>
-                <div class="contact-card-value">+221 76 588 96 98</div>
-                <div class="contact-card-hint">Appuyer pour appeler immédiatement</div>
-              </div>
-            </a>
-
-            <a class="contact-card" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener">
-              <div class="contact-card-icon contact-card-icon--wa" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-card-label">Messagerie WhatsApp</div>
-                <div class="contact-card-value">76 588 96 98</div>
-                <div class="contact-card-hint">Le numéro est actif sur WhatsApp pour vos demandes</div>
-              </div>
-            </a>
-
-            <div class="contact-card">
-              <div class="contact-card-icon" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="9"/>
-                  <path d="M12 7v5l3 2"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-card-label">Disponibilité</div>
-                <div class="contact-card-value">24h/24 et 7j/7</div>
-                <div class="contact-card-hint">Continuité de service de jour comme de nuit</div>
-              </div>
-            </div>
-
-            <div class="contact-card">
-              <div class="contact-card-icon" aria-hidden="true">
-                <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                  <circle cx="12" cy="10" r="3"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-card-label">Zone d’intervention</div>
-                <div class="contact-card-value">Sénégal</div>
-                <div class="contact-card-hint">Résidences, entreprises, hôtels et événements</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="quote-card">
-          <h3>Demander un devis</h3>
-          <p class="quote-card-sub">Remplissez vos informations puis envoyez directement votre demande sur WhatsApp en un clic.</p>
-
-          <form class="quote-form" id="quoteForm">
-            <div class="form-row">
-              <div class="field">
-                <label for="fName">Nom complet ou entreprise</label>
-                <input id="fName" name="name" type="text" placeholder="Votre nom ou société" required>
-              </div>
-              <div class="field">
-                <label for="fPhone">Votre numéro de téléphone</label>
-                <input id="fPhone" name="phone" type="tel" placeholder="Ex. : 77 000 00 00" required>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="field">
-                <label for="fService">Service souhaité</label>
-                <select id="fService" name="service">
-                  <option value="Gardiennage">Gardiennage</option>
-                  <option value="Accueil et contrôle d’accès">Accueil et contrôle d’accès</option>
-                  <option value="Rondes et patrouilles 24h/7j">Rondes et patrouilles 24h/7j</option>
-                  <option value="Agents cynophiles">Agents cynophiles</option>
-                  <option value="Intervention">Intervention</option>
-                  <option value="Protection rapprochée">Protection rapprochée</option>
-                  <option value="Sécurité événementielle">Sécurité événementielle</option>
-                  <option value="Vidéosurveillance">Vidéosurveillance</option>
-                  <option value="Audit et conseil">Audit et conseil</option>
-                  <option value="Plusieurs services / Étude complète">Plusieurs services / Étude complète</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="fSite">Type de site ou localité</label>
-                <input id="fSite" name="site" type="text" placeholder="Ex. : Villa, bureau, hôtel, Dakar...">
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="fNeed">Précisions sur votre besoin</label>
-              <textarea id="fNeed" name="need" rows="3" placeholder="Horaires souhaités, nombre d’agents estimé, date d’événement..."></textarea>
-            </div>
-
-            <div class="form-actions">
-              <button class="btn btn-whatsapp" type="submit">
-                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                </svg>
-                Envoyer sur WhatsApp
-              </button>
-              <button class="btn btn-outline-navy" type="button" id="prepareBtn">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-                </svg>
-                Préparer le message
-              </button>
-            </div>
-          </form>
-
-          <div class="prepared-box" id="preparedBox" hidden>
-            <div class="prepared-head">
-              <strong>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                  <polyline points="22 4 12 14.01 9 11.01"/>
-                </svg>
-                Message prêt pour Sama Sécurité
-              </strong>
-              <button class="btn btn-outline-navy btn-sm" type="button" id="copyBtn">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-                </svg>
-                Copier
-              </button>
-            </div>
-            <textarea id="preparedOutput" rows="6" readonly aria-label="Message de devis préparé"></textarea>
-            <div class="status-note" id="copyStatus" aria-live="polite"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Pied de page -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-logo-wrap">
-            <img src="images/img01.jpg" width="500" height="500" decoding="async" alt="Sama Sécurité" data-fallback="logo">
-          </div>
-          <p class="footer-desc">
-            Sama Sécurité, agence de sécurité privée au Sénégal : surveillance humaine, intervention mobile, protection rapprochée, sécurité événementielle et vidéosurveillance.
-          </p>
-        </div>
-
-        <div>
-          <h4>Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#services">Nos services</a></li>
-            <li><a href="#humaine">Surveillance humaine</a></li>
-            <li><a href="#protection">Protection et intervention</a></li>
-            <li><a href="#techno">Technologie et conseil</a></li>
-            <li><a href="#methode">Notre méthode</a></li>
-            <li><a href="#photos">Sur le terrain</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Contact direct</h4>
-          <ul class="footer-links">
-            <li>
-              <a href="tel:+221765889698">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-                +221 76 588 96 98
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener">
-                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-                </svg>
-                WhatsApp : 76 588 96 98
-              </a>
-            </li>
-            <li>
-              <a href="#devis">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <path d="M14 2v6h6"/>
-                </svg>
-                Demander un devis en ligne
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>Sama Sécurité — Sécurité privée au Sénégal</span>
-        <a href="#top">Haut de page</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Bouton WhatsApp flottant -->
-  <a class="wa-float" href="https://wa.me/221765889698?text=Bonjour%20Sama%20S%C3%A9curit%C3%A9%2C%20je%20souhaite%20des%20informations%20sur%20vos%20services." target="_blank" rel="noopener" aria-label="Contacter Sama Sécurité sur WhatsApp au 76 588 96 98">
-    <svg class="icon-lg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.28-1.38a9.86 9.86 0 0 0 4.76 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.12c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z"/>
-    </svg>
-    <span class="wa-float-label">WhatsApp • 76 588 96 98</span>
-  </a>
-
-  <!-- Visionneuse photo (Lightbox) -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
-    <div class="lightbox-dialog">
-      <div class="lightbox-media">
-        <img id="lightboxImg" src="" alt="">
-      </div>
-      <div class="lightbox-bar">
-        <strong id="lightboxCaption"></strong>
-        <div class="lightbox-controls">
-          <button class="icon-btn" type="button" id="lbPrev" aria-label="Photo précédente">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m15 18-6-6 6-6"/>
-            </svg>
-          </button>
-          <button class="icon-btn" type="button" id="lbNext" aria-label="Photo suivante">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m9 18 6-6-6-6"/>
-            </svg>
-          </button>
-          <button class="icon-btn" type="button" id="lbClose" aria-label="Fermer la photo">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M18 6 6 18"/>
-              <path d="m6 6 12 12"/>
-            </svg>
-          </button>
-        </div>
-      </div>
+    <div class="hero-logo-card" style="padding:0;overflow:hidden;">
+      <img src="logo.png" alt="Logo Librairie Touba Darou Rahim" style="width:100%;height:auto;display:block;border-radius:calc(1rem - 3px);">
     </div>
   </div>
+  <div class="band" id="band" aria-label="Livres"></div>
+</div>
 
-  <script>
-    (() => {
-      const WHATSAPP_NUMBER = '221765889698';
+<section id="livres"><div class="wrap">
+  <h2 data-t="books_h"></h2><p class="lead" data-t="books_p"></p>
+  <div class="controls">
+    <div class="search-box">
+      <input type="search" id="search" aria-label="Rechercher" placeholder="Rechercher un titre ou un auteur...">
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Catégories"></div>
+  </div>
+  <div class="books" id="books"></div>
+</div></section>
 
-      // Menu mobile
-      const navToggle = document.getElementById('navToggle');
-      const mobileDrawer = document.getElementById('mobileDrawer');
-      const navToggleIcon = document.getElementById('navToggleIcon');
+<section id="rayons" class="about"><div class="wrap">
+  <div class="rayons-head">
+    <div>
+      <span class="rayons-kicker" data-t="rayons_k"></span>
+      <h2 data-t="rayons_h"></h2>
+    </div>
+    <p class="lead" data-t="rayons_p"></p>
+  </div>
+  <div class="rayons-layout">
+    <article class="rayon-lead">
+      <div class="rayon-lead-media">
+        <svg viewBox="0 0 640 400" role="img" aria-label="Rayon scolaire et fournitures">
+          <defs><linearGradient id="shelfBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b1f5e"/><stop offset="100%" stop-color="#2e3192"/></linearGradient></defs>
+          <rect width="640" height="400" fill="url(#shelfBg)"/>
+          <rect x="0" y="318" width="640" height="16" fill="#0b0d2e" opacity=".65"/>
+          <rect x="0" y="334" width="640" height="66" fill="#14174a"/>
+          <rect x="64" y="98" width="38" height="220" rx="3" fill="#e2eefb"/>
+          <rect x="108" y="82" width="46" height="236" rx="3" fill="#00a0e9"/>
+          <rect x="160" y="110" width="34" height="208" rx="3" fill="#f59e0b"/>
+          <rect x="200" y="74" width="52" height="244" rx="3" fill="#ffffff"/>
+          <rect x="200" y="74" width="52" height="28" fill="#128c4a"/>
+          <g transform="rotate(-11 315 220)"><rect x="275" y="96" width="42" height="224" rx="3" fill="#38bdf8"/></g>
+          <rect x="424" y="206" width="94" height="112" rx="6" fill="#00a0e9"/>
+        </svg>
+        <span class="rayon-badge" data-t="rayons_badge"></span>
+      </div>
+      <div class="rayon-lead-body">
+        <h3 data-t="c1"></h3>
+        <p data-t="d1"></p>
+        <a href="#contact" class="rayon-cta"><span data-t="rayons_cta"></span><span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <div class="rayons-index">
+      <a href="#contact" class="rayon-item"><span class="rayon-num">01</span><div><h3 data-t="c2"></h3><p data-t="d2"></p></div><span class="rayon-arr" aria-hidden="true">→</span></a>
+      <a href="#contact" class="rayon-item"><span class="rayon-num">02</span><div><h3 data-t="c3"></h3><p data-t="d3"></p></div><span class="rayon-arr" aria-hidden="true">→</span></a>
+      <a href="#contact" class="rayon-item"><span class="rayon-num">03</span><div><h3 data-t="c4"></h3><p data-t="d4"></p></div><span class="rayon-arr" aria-hidden="true">→</span></a>
+      <a href="#contact" class="rayon-item"><span class="rayon-num">04</span><div><h3 data-t="c5"></h3><p data-t="d5"></p></div><span class="rayon-arr" aria-hidden="true">→</span></a>
+      <a href="#contact" class="rayon-item"><span class="rayon-num">05</span><div><h3 data-t="c6"></h3><p data-t="d6"></p></div><span class="rayon-arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div></section>
 
-      const setDrawerOpen = (open) => {
-        mobileDrawer.classList.toggle('is-open', open);
-        navToggle.setAttribute('aria-expanded', String(open));
-        navToggleIcon.innerHTML = open
-          ? '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'
-          : '<line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>';
-      };
+<section id="apropos"><div class="wrap two">
+  <div><h2 data-t="about_h"></h2><p class="lead" data-t="about_p"></p></div>
+  <ul class="about">
+    <li><b data-t="a1t"></b><span data-t="a1d"></span></li>
+    <li><b data-t="a2t"></b><span data-t="a2d"></span></li>
+    <li><b data-t="a3t"></b><span data-t="a3d"></span></li>
+  </ul>
+</div></section>
 
-      navToggle.addEventListener('click', () => {
-        const isOpen = mobileDrawer.classList.contains('is-open');
-        setDrawerOpen(!isOpen);
-      });
+<section id="contact" style="background:var(--soft)"><div class="wrap two">
+  <div>
+    <h2 data-t="contact_h"></h2><p class="lead" data-t="contact_p"></p>
+    <div class="row"><svg class="i"><use href="#i-pin"/></svg><div><small data-t="addr_l"></small><span data-t="addr_v"></span></div></div>
+    <div class="row"><svg class="i"><use href="#i-phone"/></svg><div><small data-t="tel_l"></small><a class="ltr" href="tel:+221771032476">77 103 24 76</a><br><a class="ltr" href="tel:+221770658046">77 065 80 46</a></div></div>
+    <div class="row"><svg class="i"><use href="#i-mail"/></svg><div><small data-t="mail_l"></small><a href="mailto:Diopccheikh89@gmail.com">Diopccheikh89@gmail.com</a></div></div>
+    <a class="btn w" href="https://wa.me/221771032476" target="_blank" rel="noopener noreferrer"><span data-t="btn_wa"></span></a>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="nom" data-t="f_name"></label><input id="nom" name="nom" required autocomplete="name" placeholder="Ex : Moussa Diop"></div>
+    <div><label for="tel" data-t="f_tel"></label><input id="tel" name="tel" type="tel" autocomplete="tel" dir="ltr" placeholder="Ex : 77 000 00 00"></div>
+    <div><label for="msg" data-t="f_msg"></label><textarea id="msg" name="msg" required placeholder="Titre du livre, fournitures ou question..."></textarea></div>
+    <div class="form-actions">
+      <button class="btn w" type="button" id="send-wa"><span data-t="f_send_wa"></span></button>
+      <button class="btn p" type="submit"><svg class="i"><use href="#i-mail"/></svg><span data-t="f_send"></span></button>
+    </div>
+    <div id="f-status" class="form-status" role="status" aria-live="polite"></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
 
-      mobileDrawer.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => setDrawerOpen(false));
-      });
+<script>
+(function(){
+var T={
+fr:{top:"Librairie et papeterie · Petersen, Dakar",nav_books:"Nos livres",nav_about:"À propos",nav_contact:"Contact",
+h1:"Des livres pour apprendre, du papier pour écrire.",hero_p:"La Librairie Touba Darou Rahim vous accueille à Petersen avec ses livres, ses fournitures scolaires et sa papeterie, pour les élèves, les familles et les bureaux.",
+btn_books:"Découvrir les livres",btn_wa:"Écrire sur WhatsApp",books_h:"Quelques titres de nos rayons",books_p:"Ouvrages religieux, classiques, manuels scolaires, jeunesse et encyclopédies disponibles en boutique ou sur commande.",
+g_all:"Tous",g_rel:"Religieux",g_lit:"Littérature",g_kid:"Jeunesse",g_dev:"Développement",g_edu:"Manuels & Éducation",
+search_ph:"Rechercher un titre ou un auteur...",empty:"Aucun livre trouvé pour cette recherche.",
+rayons_k:"En boutique · Petersen",rayons_h:"Nos rayons",rayons_p:"Ouvrages au programme, fournitures scolaires et matériel de bureau disponibles immédiatement ou sur commande.",rayons_badge:"Rentrée & Programmes officiels",rayons_cta:"Vérifier une liste scolaire",
+c1:"Scolaire & Parascolaire",d1:"Manuels officiels du primaire au lycée, Ami et Rémi, calcul, annales corrigées, dictionnaires et encyclopédies.",c2:"Livres religieux & Corans",d2:"Exemplaires du Saint Coran (tajwid, traductions), recueils de hadiths, ouvrages de référence et lectures spirituelles.",c3:"Littérature africaine & Jeunesse",d3:"Romans francophones, classiques sénégalais, essais, contes illustrés et albums éducatifs.",c4:"Fournitures scolaires & Dessin",d4:"Cahiers, stylos, trousses, cartables, feuilles Canson, crayons de couleur et petit matériel de traçage.",c5:"Papeterie & Bureau",d5:"Ramettes papier A4/A3, classeurs, chemises cartonnées, registres, agrafeuses et enveloppes pour professionnels.",c6:"Commandes sur demande",d6:"Un manuel précis ou un ouvrage introuvable en rayon ? Contactez-nous par téléphone ou WhatsApp pour le réserver.",
+about_h:"Une librairie de quartier",about_p:"Installée à Petersen, la librairie accompagne les lecteurs et les écoliers avec des conseils simples et des prix accessibles.",
+a1t:"Un large choix",a1d:"Livres et fournitures réunis sous le même toit.",a2t:"Un accueil attentif",a2d:"Nous vous aidons à trouver le bon titre ou le bon matériel.",a3t:"Une réponse rapide",a3d:"Appelez ou écrivez sur WhatsApp pour vérifier un article.",
+contact_h:"Nous contacter",contact_p:"Passez à la boutique ou écrivez-nous.",addr_l:"Adresse",addr_v:"Petersen, Dakar",tel_l:"Téléphone",mail_l:"E-mail",
+f_name:"Votre nom",f_tel:"Votre téléphone",f_msg:"Votre demande",f_send:"Envoyer par e-mail",f_send_wa:"Envoyer via WhatsApp",f_err:"Veuillez renseigner votre nom et votre demande.",f_ok_wa:"Ouverture de WhatsApp avec votre message prêt à envoyer…",f_ok_mail:"Ouverture de votre messagerie (Diopccheikh89@gmail.com)…",sub:"Demande – Librairie Touba Darou Rahim",foot:"Librairie Touba Darou Rahim · Petersen, Dakar"},
+en:{top:"Bookshop and stationery · Petersen, Dakar",nav_books:"Our books",nav_about:"About",nav_contact:"Contact",
+h1:"Books to learn from, paper to write on.",hero_p:"Librairie Touba Darou Rahim welcomes you in Petersen with books, school supplies and stationery for students, families and offices.",
+btn_books:"Browse the books",btn_wa:"Message on WhatsApp",books_h:"A few titles from our shelves",books_p:"Religious works, classics, textbooks, children's books and encyclopedias available in store or to order.",
+g_all:"All",g_rel:"Religious",g_lit:"Literature",g_kid:"Children",g_dev:"Self-help",g_edu:"Textbooks & Education",
+search_ph:"Search by title or author...",empty:"No books matched your search.",
+rayons_k:"In store · Petersen",rayons_h:"Our departments",rayons_p:"Curriculum textbooks, school supplies and office stationery available in store or to order.",rayons_badge:"Back to school & Official curricula",rayons_cta:"Check a school supply list",
+c1:"School & Study Books",d1:"Official textbooks from primary to high school, Ami et Rémi, math workbooks, dictionaries and encyclopedias.",c2:"Religious Books & Qurans",d2:"Copies of the Holy Quran (tajweed, translations), hadith collections, reference works and spiritual reading.",c3:"African Literature & Youth",d3:"Francophone novels, Senegalese classics, essays, illustrated tales and educational children’s books.",c4:"School & Art Supplies",d4:"Notebooks, pens, pencil cases, school bags, drawing paper, coloured pencils and drafting tools.",c5:"Office Stationery",d5:"A4/A3 paper reams, binders, folders, ledgers, staplers and envelopes for offices and businesses.",c6:"Special Orders",d6:"Looking for a specific textbook or out-of-stock title? Call or message us on WhatsApp to reserve it.",
+about_h:"A neighbourhood bookshop",about_p:"Based in Petersen, the shop helps readers and schoolchildren with simple advice and affordable prices.",
+a1t:"A wide choice",a1d:"Books and supplies under one roof.",a2t:"A warm welcome",a2d:"We help you find the right title or the right supplies.",a3t:"A quick answer",a3d:"Call or message us on WhatsApp to check an item.",
+contact_h:"Contact us",contact_p:"Visit the shop or write to us.",addr_l:"Address",addr_v:"Petersen, Dakar",tel_l:"Phone",mail_l:"Email",
+f_name:"Your name",f_tel:"Your phone",f_msg:"Your request",f_send:"Send by email",f_send_wa:"Send via WhatsApp",f_err:"Please enter your name and your request.",f_ok_wa:"Opening WhatsApp with your pre-filled message…",f_ok_mail:"Opening your email client (Diopccheikh89@gmail.com)…",sub:"Request – Librairie Touba Darou Rahim",foot:"Librairie Touba Darou Rahim · Petersen, Dakar"},
+ar:{top:"مكتبة وقرطاسية · بيترسن، داكار",nav_books:"كتبنا",nav_about:"من نحن",nav_contact:"اتصل بنا",
+h1:"كتب للتعلّم، وورق للكتابة.",hero_p:"ترحّب بكم مكتبة طوبى دار الرحيم في بيترسن بكتبها وأدواتها المدرسية وقرطاسيتها، للتلاميذ والأسر والمكاتب.",
+btn_books:"اكتشف الكتب",btn_wa:"راسلنا على واتساب",books_h:"بعض العناوين من رفوفنا",books_p:"كتب دينية وكلاسيكيات وكتب مدرسية وموسوعات متوفرة في المكتبة أو بالطلب.",
+g_all:"الكل",g_rel:"ديني",g_lit:"أدب",g_kid:"للأطفال",g_dev:"تطوير الذات",g_edu:"الكتب المدرسية والتعليم",
+search_ph:"ابحث عن عنوان أو مؤلف...",empty:"لم يتم العثور على كتب مطابقة.",
+rayons_k:"في المتجر · بيترسن",rayons_h:"أقسامنا",rayons_p:"الكتب المدرسية المقررة والأدوات المكتبية متوفرة مباشرة في المكتبة أو عبر الطلب المسبق.",rayons_badge:"الدخول المدرسي والمناهج الرسمية",rayons_cta:"التحقق من قائمة الأدوات المدرسية",
+c1:"الكتب المدرسية وشبه المدرسية",d1:"كتب المناهج الرسمية من الابتدائي إلى الثانوي، كتب الحساب، القواميس والموسوعات.",c2:"المصاحف والكتب الدينية",d2:"مصاحف شريفة بروايات وطبعات متنوعة، كتب الحديث والسيرة والمراجع الدينية.",c3:"الأدب الإفريقي وكتب الناشئة",d3:"روايات، كلاسيكيات الأدب السنغالي، مقالات، قصص مصورة وكتب تعليمية للأطفال.",c4:"الأدوات المدرسية والرسم",d4:"دفاتر، أقلام، مقالم، حقائب مدرسية، أوراق رسم وأقلام تلوين.",c5:"قرطاسية المكاتب والإدارات",d5:"رزم ورق A4/A3، ملفات، سجلات محاسبة، دباسات وأظرف للمكاتب والشركات.",c6:"طلبات خاصة وحجز",d6:"تبحث عن كتاب غير متوفر على الرف؟ تواصل معنا عبر الهاتف أو واتساب لتوفيره لك.",
+about_h:"مكتبة الحيّ",about_p:"في بيترسن، نرافق القرّاء والتلاميذ بنصائح بسيطة وأسعار في المتناول.",
+a1t:"تشكيلة واسعة",a1d:"الكتب والأدوات تحت سقف واحد.",a2t:"استقبال لطيف",a2d:"نساعدك في إيجاد العنوان أو الأداة المناسبة.",a3t:"ردّ سريع",a3d:"اتصل بنا أو راسلنا على واتساب للتأكد من توفر أي مادة.",
+contact_h:"اتصل بنا",contact_p:"زورونا في المكتبة أو راسلونا.",addr_l:"العنوان",addr_v:"بيترسن، داكار",tel_l:"الهاتف",mail_l:"البريد الإلكتروني",
+f_name:"الاسم",f_tel:"الهاتف",f_msg:"طلبك",f_send:"أرسل بالبريد الإلكتروني",f_send_wa:"أرسل عبر واتساب",f_err:"يرجى إدخال الاسم والطلب.",f_ok_wa:"جاري فتح واتساب مع رسالتك جاهزة للإرسال…",f_ok_mail:"جاري فتح تطبيق البريد الإلكتروني (Diopccheikh89@gmail.com)…",sub:"طلب – مكتبة طوبى دار الرحيم",foot:"مكتبة طوبى دار الرحيم · بيترسن، داكار"}};
 
-      document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
-        setDrawerOpen(false);
-        navToggle.focus();
-      }
+var PAL={
+  g_rel:{bg:"#0d3b2e",ac:"#d4af37",tx:"#ffffff"},
+  g_lit:{bg:"#8b2635",ac:"#f4a261",tx:"#fff8f0"},
+  g_kid:{bg:"#0077b6",ac:"#ffd166",tx:"#ffffff"},
+  g_dev:{bg:"#1d3557",ac:"#e76f51",tx:"#f1faee"},
+  g_edu:{bg:"#2e3192",ac:"#00a0e9",tx:"#ffffff"}
+};
+
+function svgCover(t,a,g){
+  var p=PAL[g]||PAL.g_lit;
+  var esc=function(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");};
+  var words=t.split(" "),lines=[],cur="";
+  words.forEach(function(w){if((cur+" "+w).trim().length>15){if(cur)lines.push(cur);cur=w;}else{cur=(cur+" "+w).trim();}});
+  if(cur)lines.push(cur);
+  lines=lines.slice(0,4);
+  var tspans=lines.map(function(l,i){return '<tspan x="100" dy="'+(i===0?0:22)+'">'+esc(l)+'</tspan>';}).join("");
+  var svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">'
+    +'<rect width="200" height="300" fill="'+p.bg+'"/>'
+    +'<rect x="10" y="10" width="180" height="280" rx="6" fill="none" stroke="'+p.ac+'" stroke-width="2" opacity=".85"/>'
+    +'<rect x="0" y="0" width="200" height="10" fill="'+p.ac+'"/>'
+    +'<rect x="0" y="290" width="200" height="10" fill="'+p.ac+'"/>'
+    +'<text x="100" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="'+p.tx+'">'+tspans+'</text>'
+    +'<line x1="55" y1="215" x2="145" y2="215" stroke="'+p.ac+'" stroke-width="1.5"/>'
+    +'<text x="100" y="242" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="'+p.ac+'">'+esc((a||"").slice(0,26))+'</text>'
+    +'<text x="100" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="'+p.tx+'" opacity=".65">LTDR · DAKAR</text>'
+    +'</svg>';
+  return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
+}
+
+var B=[
+  // 13 couvertures ajoutées
+  {t:"Faysal at-Tafriqa (L'Islam et la Zandaqa)",ta:"فيصل التفرقة بين الإسلام والزندقة",a:"Imam Al-Ghazali",aa:"حجة الإسلام الإمام الغزالي",g:"g_rel",img:"covers/faysal-at-tafriqa.jpg"},
+  {t:"Ad-Durar As-Saniyya fi al-Ajwiba an-Najdiyya (16 vol.)",ta:"الدرر السنية في الأجوبة النجدية (16 مجلداً)",a:"Abd ar-Rahman ibn Qasim al-Hanbali",aa:"عبد الرحمن بن محمد بن قاسم الحنبلي النجدي",g:"g_rel",img:"covers/al-durar-as-saniyya.jpg",fit:true},
+  {t:"Büyük Doğuş : Mecdü’t Tâlîd",ta:"المجد التالد في مناقب الشيخ خالد",a:"İbrahim Fasih Haydarî · Semerkand",aa:"إبراهيم فصيح الحيدري",g:"g_rel",img:"covers/mecdu-t-talid.jpg"},
+  {t:"Hâdî al-Arwâh ilâ Bilâd al-Afrâh (Vol. 2)",ta:"حادي الأرواح إلى بلاد الأفراح (المجلد الثاني)",a:"Imam Ibn Qayyim al-Jawziyya",aa:"الإمام ابن قيم الجوزية",g:"g_rel",img:"covers/hadi-al-arwah.jpg"},
+  {t:"Dhawq as-Salâh chez Ibn Al-Qayyim",ta:"ذوق الصلاة عند ابن القيم",a:"Dr Adel ibn Abd ach-Chakour az-Zurqi",aa:"عادل بن عبد الشكور الزرقي",g:"g_rel",img:"covers/dhawq-as-salah.jpg"},
+  {t:"Qawl al-Imâm al-Bukhârî : Ma'rûf al-Hadîth",ta:"قول الإمام البخاري: معروف الحديث ومدى دلالته على التوثيق",a:"Dr Ad-Dawrânî ibn Abdillâh",aa:"د. الدوراني بن عبد الله بن عبد الغني",g:"g_rel",img:"covers/qawl-al-imam-al-bukhari.jpg"},
+  {t:"Charh Boulough Al-Marâm (Vol. 3)",ta:"شرح بلوغ المرام من أدلة الأحكام (الجزء الثالث)",a:"Pr Sa'd ibn Nasir ach-Chathri",aa:"أ. د. سعد بن ناصر الشثري",g:"g_rel",img:"covers/sharh-bulugh-al-maram.jpg"},
+  {t:"Ashal Tarîqa (Mémoriser le Coran & Science religieuse)",ta:"أسهل طريقة لحفظ القرآن الكريم وطلب العلم الشرعي",a:"Dr Abd al-Muhsin al-Qasim",aa:"د. عبد المحسن بن محمد القاسم",g:"g_rel",img:"covers/ashal-tariqa.jpg"},
+  {t:"Sahih Al-Boukhari",ta:"صحيح البخاري (الجامع المسند الصحيح المختصر)",a:"Imam Al-Bukhârî · Dar Ibn Kathir",aa:"الإمام أبو عبد الله محمد بن إسماعيل البخاري",g:"g_rel",img:"covers/sahih-al-bukhari.jpg"},
+  {t:"Haqiqat e Insan — Sfar e Ehsan",ta:"حقيقة إنسان - سفر إحسان (قلب)",a:"Abdul Aleem Farhati Owaisi Qadri",aa:"عبد العليم فرحاتي أويسي قادري",g:"g_rel",img:"covers/haqiqat-e-insan.jpg"},
+  {t:"Dalâ'il al-Khayrât",ta:"دلائل الخيرات",a:"Imam Muhammad ibn Sulayman al-Jazuli",aa:"الإمام أبو عبد الله محمد بن سليمان الجزولي",g:"g_rel",img:"covers/dalail-al-khayrat.jpg"},
+  {t:"Hidayaat Al-Qor'aan (Hizb 60)",ta:"هدايات القرآن (الحزب 60)",a:"Dr. Said Amrani",aa:"د. سعيد عمراني",g:"g_rel",img:"covers/hidayaat-al-qoraan.jpg",fit:true},
+  {t:"Hikayat e Sahaba (Sabaq Amoz Waqiyat)",ta:"حكايات صحابة",a:"Récits des Compagnons",aa:"سبق آموز واقعات",g:"g_rel",img:"covers/hikayat-e-sahaba.jpg"},
+  // Littérature africaine & sénégalaise
+  {t:"Une si longue lettre",a:"Mariama Bâ",g:"g_lit",isbn:"9782842612894"},
+  {t:"L’Aventure ambiguë",a:"Cheikh Hamidou Kane",g:"g_lit",isbn:"9782264036933"},
+  {t:"Les Bouts de bois de Dieu",a:"Ousmane Sembène",g:"g_lit",isbn:"9782266023191"},
+  {t:"Maïmouna",a:"Abdoulaye Sadji",g:"g_lit",isbn:"9782708700505"},
+  {t:"L’Enfant noir",a:"Camara Laye",g:"g_lit",isbn:"9782266178945"},
+  {t:"Soundiata ou l'épopée mandingue",a:"Djibril Tamsir Niane",g:"g_lit",isbn:"9782708700789"},
+  {t:"La Plus Secrète Mémoire des hommes",a:"Mohamed Mbougar Sarr",g:"g_lit",isbn:"9782848768861"},
+  {t:"Frère d’âme",a:"David Diop",g:"g_lit",isbn:"9782021398243"},
+  // Classiques mondiaux
+  {t:"L’Alchimiste",a:"Paulo Coelho",g:"g_lit",isbn:"9782290004449"},
+  {t:"L’Étranger",a:"Albert Camus",g:"g_lit",isbn:"9782070360024"},
+  {t:"Les Misérables",a:"Victor Hugo",g:"g_lit",isbn:"9782253096337"},
+  {t:"Germinal",a:"Émile Zola",g:"g_lit",isbn:"9782253004226"},
+  {t:"1984",a:"George Orwell",g:"g_lit",isbn:"9782070368228"},
+  {t:"La Ferme des animaux",a:"George Orwell",g:"g_lit",isbn:"9782070375165"},
+  {t:"Fahrenheit 451",a:"Ray Bradbury",g:"g_lit",isbn:"9782070415731"},
+  // Jeunesse
+  {t:"Le Petit Prince",ta:"الأمير الصغير",a:"Antoine de Saint-Exupéry",aa:"أنطوان دو سانت إكزوبيري",g:"g_kid",isbn:"9782070612758"},
+  {t:"Harry Potter à l’école des sorciers",a:"J. K. Rowling",g:"g_kid",isbn:"9782070584628"},
+  {t:"Vingt mille lieues sous les mers",a:"Jules Verne",g:"g_kid",isbn:"9782253006336"},
+  // Développement personnel & Business
+  {t:"Comment se faire des amis",a:"Dale Carnegie",g:"g_dev",isbn:"9782253009108"},
+  {t:"Sapiens : Une brève histoire de l’humanité",a:"Yuval Noah Harari",g:"g_dev",isbn:"9782226257017"}
+];
+
+var L="fr",F="g_all",Q="",r=document.documentElement;
+
+window.__ltdrErr=function(imgEl,idx){
+  imgEl.onerror=null;
+  var b=B[idx];
+  var title=(L==="ar"&&b.ta?b.ta:b.t);
+  var author=(L==="ar"&&b.aa?b.aa:b.a);
+  imgEl.src=svgCover(title,author,b.g);
+};
+
+function cover(b,idx){
+  var title=(L==="ar"&&b.ta?b.ta:b.t);
+  var author=(L==="ar"&&b.aa?b.aa:b.a);
+  var src=b.img?b.img:("https://covers.openlibrary.org/b/isbn/"+b.isbn+"-L.jpg?default=false");
+  var cls="cover"+(b.fit?" fit":"");
+  return '<div class="'+cls+'"><img src="'+src+'" alt="'+title.replace(/"/g,'&quot;')+'" loading="lazy" onerror="window.__ltdrErr(this,'+idx+')"></div>';
+}
+
+function renderFilters(){
+  var d=T[L],has={};
+  B.forEach(function(b){has[b.g]=true;});
+  var cats=["g_all","g_rel","g_edu","g_lit","g_kid","g_dev"].filter(function(c){return c==="g_all"||has[c];});
+  if(F!=="g_all"&&!has[F])F="g_all";
+  document.getElementById("filters").innerHTML=cats.map(function(c){
+    return '<button type="button" data-f="'+c+'" aria-pressed="'+(F===c)+'">'+d[c]+'</button>';
+  }).join("");
+  document.querySelectorAll("#filters button").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      F=btn.getAttribute("data-f");
+      renderFilters();
+      renderBooks();
     });
+  });
+}
 
-    // Filtrage des services par famille
-      const serviceFilterBtns = document.querySelectorAll('[data-service-filter]');
-      const familyBlocks = document.querySelectorAll('[data-family]');
+function renderBooks(){
+  var d=T[L],ql=Q.toLowerCase().trim();
+  var list=B.map(function(b,i){return {b:b,i:i};}).filter(function(o){
+    if(F!=="g_all"&&o.b.g!==F)return false;
+    if(!ql)return true;
+    return (o.b.t+" "+(o.b.ta||"")+" "+o.b.a+" "+(o.b.aa||"")).toLowerCase().indexOf(ql)!==-1;
+  });
+  var grid=document.getElementById("books");
+  if(!list.length){
+    grid.innerHTML='<p class="empty">'+d.empty+'</p>';
+    return;
+  }
+  grid.innerHTML=list.map(function(o){
+    var b=o.b;
+    return '<div class="bk">'+cover(b,o.i)+'<h3>'+(L==="ar"&&b.ta?b.ta:b.t)+'</h3><small>'+(L==="ar"&&b.aa?b.aa:b.a)+'</small><span class="tag">'+d[b.g]+'</span></div>';
+  }).join("");
+}
 
-      serviceFilterBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const selected = btn.getAttribute('data-service-filter');
-          serviceFilterBtns.forEach((b) => { b.classList.remove('is-active'); b.setAttribute('aria-pressed', String(b === btn)); });
-          btn.classList.add('is-active');
+function render(){
+  var d=T[L];
+  document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=d[e.getAttribute("data-t")]});
+  document.getElementById("search").placeholder=d.search_ph;
+  r.lang=L;r.dir=L==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-lang]").forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-lang")===L)});
+  document.getElementById("band").innerHTML=B.slice(0,18).map(function(b,i){return cover(b,i);}).join("");
+  renderFilters();
+  renderBooks();
+  document.getElementById("foot").textContent="© "+new Date().getFullYear()+" "+d.foot;
+  document.title=d.foot.split(" · ")[0];
+}
 
-          familyBlocks.forEach((block) => {
-            const match = selected === 'all' || block.getAttribute('data-family') === selected;
-            block.hidden = !match;
-          });
-        });
-      });
-
-      // Sélection rapide d'un service vers le formulaire de devis
-      const serviceSelect = document.getElementById('fService');
-      const devisSection = document.getElementById('devis');
-      const nameInput = document.getElementById('fName');
-
-      document.querySelectorAll('[data-select-service]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const serviceName = btn.getAttribute('data-select-service');
-          serviceSelect.value = serviceName;
-          devisSection.scrollIntoView({ behavior: 'smooth' });
-          setTimeout(() => nameInput.focus({ preventScroll: true }), 450);
-        });
-      });
-
-      // Filtrage de la galerie photo
-      const galleryFilterBtns = document.querySelectorAll('[data-gallery-filter]');
-      const galleryGroups = document.querySelectorAll('[data-gallery-group]');
-
-      galleryFilterBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const selected = btn.getAttribute('data-gallery-filter');
-          galleryFilterBtns.forEach((b) => { b.classList.remove('is-active'); b.setAttribute('aria-pressed', String(b === btn)); });
-          btn.classList.add('is-active');
-
-          galleryGroups.forEach((group) => {
-            const match = selected === 'all' || group.getAttribute('data-gallery-group') === selected;
-            group.hidden = !match;
-          });
-        });
-      });
-
-      // Visionneuse photo (Lightbox)
-      const photoCards = Array.from(document.querySelectorAll('[data-lightbox-src]'));
-      const lightbox = document.getElementById('lightbox');
-      const lightboxImg = document.getElementById('lightboxImg');
-      const lightboxCaption = document.getElementById('lightboxCaption');
-      const lbClose = document.getElementById('lbClose');
-      const lbPrev = document.getElementById('lbPrev');
-      const lbNext = document.getElementById('lbNext');
-      let currentPhotoIndex = 0;
-
-      let lastFocus = null;
-    const visibleCards = () => photoCards.filter((c) => !c.closest('[hidden]'));
-    const openLightbox = (index) => {
-      const list = visibleCards();
-      if (!lightbox.classList.contains('is-open')) lastFocus = document.activeElement;
-        currentPhotoIndex = (index + list.length) % list.length;
-        const card = list[currentPhotoIndex];
-        lightboxImg.hidden = false;
-        lightboxImg.src = card.getAttribute('data-lightbox-src');
-        lightboxImg.alt = card.getAttribute('data-lightbox-caption');
-        lightboxCaption.textContent = card.getAttribute('data-lightbox-caption');
-        lightbox.classList.add('is-open');
-      document.body.style.overflow = 'hidden';
-      if (!lightbox.contains(document.activeElement)) requestAnimationFrame(() => lbClose.focus());
-      };
-
-      lightboxImg.addEventListener('error', () => {
-        lightboxImg.hidden = true;
-      });
-
-      const closeLightbox = () => {
-        lightbox.classList.remove('is-open');
-      document.body.style.overflow = '';
-      lastFocus?.focus();
-      };
-
-      photoCards.forEach((card, index) => {
-        card.addEventListener('click', () => openLightbox(visibleCards().indexOf(card)));
-      });
-
-      photoCards.forEach((card) => card.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); }
-    }));
-    lbClose.addEventListener('click', closeLightbox);
-      lbPrev.addEventListener('click', () => openLightbox(currentPhotoIndex - 1));
-      lbNext.addEventListener('click', () => openLightbox(currentPhotoIndex + 1));
-
-      lightbox.addEventListener('click', (e) => {
-        if (e.target === lightbox) closeLightbox();
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (!lightbox.classList.contains('is-open')) return;
-        if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'Tab') {
-        const items = [lbClose, lbPrev, lbNext];
-        const i = items.indexOf(document.activeElement);
-        e.preventDefault();
-        items[(i + (e.shiftKey ? 2 : 1)) % 3].focus();
-      }
-        if (e.key === 'ArrowLeft') openLightbox(currentPhotoIndex - 1);
-        if (e.key === 'ArrowRight') openLightbox(currentPhotoIndex + 1);
-      });
-
-      // Formulaire de devis & WhatsApp
-      const quoteForm = document.getElementById('quoteForm');
-      const prepareBtn = document.getElementById('prepareBtn');
-      const preparedBox = document.getElementById('preparedBox');
-      const preparedOutput = document.getElementById('preparedOutput');
-      const copyBtn = document.getElementById('copyBtn');
-      const copyStatus = document.getElementById('copyStatus');
-
-      const buildQuoteMessage = () => {
-        const name = document.getElementById('fName').value.trim();
-        const phone = document.getElementById('fPhone').value.trim();
-        const service = document.getElementById('fService').value;
-        const site = document.getElementById('fSite').value.trim();
-        const need = document.getElementById('fNeed').value.trim();
-
-        const lines = [
-          'Bonjour Sama Sécurité,',
-          'Je souhaite obtenir un devis.',
-          `Nom / Entreprise : ${name || 'Non précisé'}`,
-          `Téléphone : ${phone || 'Non précisé'}`,
-          `Service souhaité : ${service}`
-        ];
-        if (site) lines.push(`Lieu / Type de site : ${site}`);
-        if (need) lines.push(`Précisions : ${need}`);
-        return lines.join('\n');
-      };
-
-      const showPreparedMessage = (msg) => {
-        preparedOutput.value = msg;
-        preparedBox.hidden = false;
-      };
-
-      const copyMessage = async (msg) => {
-        try {
-          await navigator.clipboard.writeText(msg);
-          copyStatus.textContent = 'Message copié dans le presse-papiers.';
-        } catch {
-          preparedOutput.select();
-          copyStatus.textContent = 'Message prêt : vous pouvez le copier ci-dessus.';
-        }
-      };
-
-      quoteForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const msg = buildQuoteMessage();
-        showPreparedMessage(msg);
-        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-        window.open(waUrl, '_blank', 'noopener');
-      });
-
-      prepareBtn.addEventListener('click', () => {
-        if (!quoteForm.reportValidity()) return;
-        const msg = buildQuoteMessage();
-        showPreparedMessage(msg);
-        copyMessage(msg);
-      });
-
-      copyBtn.addEventListener('click', () => {
-        copyMessage(preparedOutput.value);
-      });
-
-      // Bouton WhatsApp flottant visible après le Hero
-      const waFloat = document.querySelector('.wa-float');
-      const toggleWaFloat = () => {
-        if (!waFloat) return;
-        waFloat.classList.toggle('is-visible', window.scrollY > 340);
-      };
-      window.addEventListener('scroll', toggleWaFloat, { passive: true });
-      toggleWaFloat();
-
-      // Fallback élégant si le dossier local images/ n'est pas encore copié
-      const applyImageFallback = (img) => {
-        if (img.dataset.fallbackApplied) return;
-        img.dataset.fallbackApplied = '1';
-
-        if (img.dataset.fallback === 'logo') {
-          const badge = document.createElement('span');
-          badge.className = 'brand-fallback';
-          badge.innerHTML = `
-            <span class="brand-fallback-badge" aria-hidden="true">
-              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                <path d="m9 12 2 2 4-4"/>
-              </svg>
-            </span>
-            <span class="brand-fallback-text">
-              <strong>SAMA SÉCURITÉ</strong>
-              <span>Sécurité privée</span>
-            </span>`;
-          img.replaceWith(badge);
-          return;
-        }
-
-        const placeholder = document.createElement('div');
-        placeholder.className = 'img-fallback-box';
-        placeholder.innerHTML = `
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-          </svg>
-          <span></span>`;
-        placeholder.querySelector('span').textContent = img.alt || 'Sama Sécurité';
-        img.replaceWith(placeholder);
-      };
-
-      document.querySelectorAll('img[data-fallback]').forEach((img) => {
-        img.addEventListener('error', () => applyImageFallback(img));
-        if (img.complete && img.naturalWidth === 0) {
-          applyImageFallback(img);
-        }
-      });
-    })();
-  </script>
+try{var s=localStorage.getItem("tdr-lang");if(s&&T[s])L=s;else{var n=(navigator.language||"fr").slice(0,2);if(T[n])L=n}}catch(e){}
+try{var th=localStorage.getItem("tdr-theme");if(th)r.setAttribute("data-theme",th)}catch(e){}
+document.querySelectorAll("[data-lang]").forEach(function(x){x.addEventListener("click",function(){L=x.getAttribute("data-lang");try{localStorage.setItem("tdr-lang",L)}catch(e){}render()})});
+document.getElementById("search").addEventListener("input",function(e){Q=e.target.value;renderBooks();});
+document.getElementById("theme").addEventListener("click",function(){
+  var cur=r.getAttribute("data-theme"),dk=cur?cur==="dark":matchMedia("(prefers-color-scheme:dark)").matches,n=dk?"light":"dark";
+  r.setAttribute("data-theme",n);try{localStorage.setItem("tdr-theme",n)}catch(e){}});
+var formEl=document.getElementById("f"),nomEl=document.getElementById("nom"),telEl=document.getElementById("tel"),msgEl=document.getElementById("msg"),statusEl=document.getElementById("f-status");
+function showStatus(txt){statusEl.textContent=txt;statusEl.classList.add("show");}
+function validateContact(){
+  var n=nomEl.value.trim(),m=msgEl.value.trim();
+  if(!n||!m){showStatus(T[L].f_err);(!n?nomEl:msgEl).focus();return null;}
+  return {n:n,t:telEl.value.trim(),m:m};
+}
+document.getElementById("send-wa").addEventListener("click",function(){
+  var v=validateContact();if(!v)return;
+  var txt=T[L].sub+"\n\n"+v.m+"\n\n— "+v.n+(v.t?" ("+v.t+")":"");
+  showStatus(T[L].f_ok_wa);
+  window.open("https://wa.me/221771032476?text="+encodeURIComponent(txt),"_blank","noopener");
+});
+formEl.addEventListener("submit",function(e){
+  e.preventDefault();
+  var v=validateContact();if(!v)return;
+  var body=v.m+"\n\n— "+v.n+(v.t?"\nTél : "+v.t:"");
+  showStatus(T[L].f_ok_mail);
+  window.location.href="mailto:Diopccheikh89@gmail.com?subject="+encodeURIComponent(T[L].sub)+"&body="+encodeURIComponent(body);
+});
+render();
+})();
+</script>
 </body>
 </html>
